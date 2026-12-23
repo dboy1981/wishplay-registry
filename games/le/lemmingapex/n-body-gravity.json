@@ -52,6 +52,10 @@
       "模拟",
       "太空"
     ],
+    "devices": [
+      "phone",
+      "computer"
+    ],
     "confirmedByAuthor": false
   }
 }

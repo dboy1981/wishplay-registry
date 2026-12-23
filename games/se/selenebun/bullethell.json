@@ -49,8 +49,10 @@
     },
     "tags": [
       "射击",
-      "弹幕",
-      "只适合电脑"
+      "弹幕"
+    ],
+    "devices": [
+      "computer"
     ],
     "confirmedByAuthor": false
   }

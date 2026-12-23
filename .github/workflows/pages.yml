@@ -1,0 +1,118 @@
+name: Publish the site
+
+on:
+  push:
+    branches: [main]
+    paths: ['games/**', .github/workflows/pages.yml]
+  # A merge made by a workflow does not count as a push, so follow the merge workflow as well.
+  workflow_run:
+    workflows: [Merge checked entries]
+    types: [completed]
+  # Authors can change their repositories and web pages at any time, so look again every day.
+  schedule:
+    - cron: '23 19 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: pages
+
+jobs:
+  # This one downloads and runs games, so it can only read, and only hands over pictures.
+  covers:
+    name: Take covers
+    if: ${{ github.event_name != 'workflow_run' || github.event.workflow_run.conclusion == 'success' }}
+    runs-on: ubuntu-24.04
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          repository: dboy1981/Wishplay
+          ref: bbde9e2e72daaede82b78e3de7f6c3ba7e0c6d63
+          persist-credentials: false
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          ref: main
+          path: registry
+          persist-credentials: false
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version: '22.x'
+          package-manager-cache: false
+      - run: npm ci --ignore-scripts
+      - name: Reuse the covers taken before
+        uses: actions/cache@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v6.1.0
+        with:
+          path: dist/covers
+          key: covers-${{ hashFiles('registry/games/**') }}
+          restore-keys: covers-
+      # Chrome draws nothing for text it has no font for, so Chinese would be missing from the pictures.
+      - run: sudo apt-get update && sudo apt-get install -y --no-install-recommends fonts-noto-cjk
+      - name: Play the new games and take covers
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+        # Parts of the output come from game authors, so GitHub must not read workflow commands from it.
+        run: |
+          echo "::stop-commands::$(uuidgen)"
+          npm run -s site -- covers registry
+      # No covers at all means something broke here. Stop, and keep the site as it is.
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: covers
+          path: dist/covers/
+          if-no-files-found: error
+          retention-days: 1
+
+  # This one never runs a game.
+  build:
+    name: Build the pages
+    needs: covers
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          repository: dboy1981/Wishplay
+          ref: bbde9e2e72daaede82b78e3de7f6c3ba7e0c6d63
+          persist-credentials: false
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          ref: main
+          path: registry
+          persist-credentials: false
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version: '22.x'
+          package-manager-cache: false
+      - run: npm ci --ignore-scripts
+      - uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
+        with:
+          name: covers
+          path: dist/covers
+      - name: Build the pages from the entries and what GitHub says today
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+        run: |
+          echo "::stop-commands::$(uuidgen)"
+          npm run -s site -- pages registry --url https://dboy1981.github.io/wishplay-registry/
+      - uses: actions/upload-pages-artifact@fc324d3547104276b827a68afc52ff2a11cc49c9 # v5.0.0
+        with:
+          path: dist/site/
+
+  # Only this one can publish, and it runs nothing but the official action.
+  deploy:
+    name: Publish
+    needs: build
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - uses: actions/deploy-pages@368f82528645a54fb793d4d04e342629a3f51346 # v5.0.1
+        id: deploy

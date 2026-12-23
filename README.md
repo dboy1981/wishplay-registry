@@ -4,6 +4,8 @@
 
 A registry of open-source HTML games. Each game is one JSON file under `games/`, holding its GitHub address, the locked version and generated metadata. The game files stay in the author's own repository.
 
+Browse, search and play the games on the [library's website](https://dboy1981.github.io/wishplay-registry/). It is in Chinese for now.
+
 Games made with any tool are welcome. The program that builds and checks the entries lives in the main [Wishplay](https://github.com/dboy1981/Wishplay) repository. Its messages are in Chinese for now.
 
 ## Register your game
@@ -25,7 +27,7 @@ Games made with any tool are welcome. The program that builds and checks the ent
 
 GitHub then downloads the game again, plays it for a few seconds and compares the result with your entry. If everything matches and you are listed under `publishers`, the pull request is merged automatically. On your first one, a maintainer has to approve the check before it starts. If it fails, the log says what is wrong and what the entry should contain.
 
-After a new release, build the entry again and open another pull request.
+The website updates itself after a merge, with a cover taken while the game was being played. It compares every game with its entry once a day and turns off one-click play when the web version no longer matches. So after a new release, a change to the web version or a new repository name, build the entry again and open another pull request.
 
 ## Suggest someone else's game
 
@@ -68,5 +70,8 @@ Entries are released under [CC0 1.0](LICENSE), so you can use them however you l
 ## For maintainers
 
 - `check.yml` is read-only and rebuilds the entries. `merge.yml` can write, but never runs a game. It merges only a single entry registered by its author and leaves every other pull request to you.
-- When the checks change, update `ref` in both files to the new commit of the main Wishplay repository.
+- `pages.yml` updates the website when entries change, after an automatic merge, and once a day. The step that takes covers runs games, so it is read-only. The step that can publish runs nothing else.
+- When the checks change, update `ref` in all three files to the new commit of the main Wishplay repository. `pages.yml` has it twice.
+- GitHub turns `pages.yml` off after 60 days without a commit. Turn it back on from the Actions page.
+- If you move the website to your own domain, change `--url` in `pages.yml` too.
 - To take a game down, set the entry's `status` to `blocked`. That address will no longer be merged automatically.

@@ -52,6 +52,10 @@
       "即时战略",
       "放置"
     ],
+    "devices": [
+      "phone",
+      "computer"
+    ],
     "confirmedByAuthor": false
   }
 }
