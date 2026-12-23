@@ -39,10 +39,13 @@ Any game with an open-source license that runs directly in the browser can be su
   "authored": {
     "title": { "en": "Game title" },
     "summary": { "en": "One sentence about it" },
-    "tags": ["puzzle"]
+    "tags": ["puzzle"],
+    "devices": ["phone", "computer"]
   }
 }
 ```
+
+`devices` says whether the game suits a phone, a computer or both. Only fill it in if you have tried the game there.
 
 Then run `npm start -- entry draft.json --out ../wishplay-registry` and open a pull request the same way. A maintainer decides whether to accept it, and the entry shows that the author has not claimed it. Authors can register the game themselves at any time, or open an issue to have it removed.
 
@@ -50,6 +53,7 @@ Then run `npm start -- entry draft.json --out ../wishplay-registry` and open a p
 
 - The repository is public, and the locked version contains an open-source license that GitHub recognizes.
 - In an offline browser, the game shows a picture within 10 seconds, has no errors or missing files, and runs from any URL path.
+- No page tells players to copy a command and run it on their computer. Scam pages work that way, so real install commands are refused too. Keep those in your README.
 - No secrets are included.
 - Every value in the entry matches GitHub and the measured result.
 
