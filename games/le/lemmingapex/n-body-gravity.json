@@ -1,0 +1,57 @@
+{
+  "schema": 1,
+  "id": "lemmingapex/n-body-gravity",
+  "status": "indexed",
+  "repo": {
+    "url": "https://github.com/lemmingapex/n-body-gravity",
+    "repositoryId": 6085247,
+    "license": "MIT",
+    "forkOf": null
+  },
+  "release": {
+    "tag": null,
+    "commit": "2d646ba71ea939519dc5201801313b5319d3ec5a",
+    "immutable": false,
+    "asset": null,
+    "bytes": null,
+    "sha256": null,
+    "entry": "index.html"
+  },
+  "web": {
+    "url": "https://lemmingapex.github.io/n-body-gravity/",
+    "entrySha256": "c5958c0f74b9bb8576c1be1f64d60fba7e1ea82d80c95e9c0294cd527b4390af",
+    "sameAsRelease": true
+  },
+  "measured": {
+    "checkedAt": "2026-12-23",
+    "engine": null,
+    "render": "webgl",
+    "input": [
+      "keyboard",
+      "mouse",
+      "touch"
+    ],
+    "audio": true,
+    "saves": true,
+    "unpackedBytes": 957571,
+    "firstFrameMs": 118,
+    "externalRequests": [],
+    "errors": 0
+  },
+  "authored": {
+    "title": {
+      "zh": "引力沙盒",
+      "en": "N-body Gravity Simulation"
+    },
+    "summary": {
+      "zh": "像拉弹弓一样发射行星，看轨道、星环和星系相撞。没有胜负，更像互动玩具。",
+      "en": "Launch planets like a slingshot and watch orbits, rings and colliding galaxies. A toy to play with, with no way to win or lose."
+    },
+    "tags": [
+      "沙盒",
+      "模拟",
+      "太空"
+    ],
+    "confirmedByAuthor": false
+  }
+}
