@@ -1,0 +1,57 @@
+{
+  "schema": 1,
+  "id": "selenebun/bullethell",
+  "status": "indexed",
+  "repo": {
+    "url": "https://github.com/selenebun/bullethell",
+    "repositoryId": 126612819,
+    "license": "MIT",
+    "forkOf": null
+  },
+  "release": {
+    "tag": null,
+    "commit": "75173f8c37868ac7f30b886da6d28560e8e4418b",
+    "immutable": false,
+    "asset": null,
+    "bytes": null,
+    "sha256": null,
+    "entry": "index.html"
+  },
+  "web": {
+    "url": "https://selenebun.github.io/bullethell/",
+    "entrySha256": "f4b20c94b02f7bf46c5159ee4ddbe887960297ac13067ff7e0fa426bd2ea61f4",
+    "sameAsRelease": true
+  },
+  "measured": {
+    "checkedAt": "2026-12-23",
+    "engine": null,
+    "render": "canvas",
+    "input": [
+      "keyboard",
+      "mouse",
+      "touch"
+    ],
+    "audio": false,
+    "saves": false,
+    "unpackedBytes": 587661,
+    "firstFrameMs": 282,
+    "externalRequests": [],
+    "errors": 0
+  },
+  "authored": {
+    "title": {
+      "zh": "弹幕射击",
+      "en": "Bullet Hell"
+    },
+    "summary": {
+      "zh": "经典纵向射击，一共 6 关，第 2、4 关有头目。只能用键盘玩，适合电脑。",
+      "en": "A classic vertical shooter with six stages and bosses in stages 2 and 4. Keyboard only, so play it on a computer."
+    },
+    "tags": [
+      "射击",
+      "弹幕",
+      "只适合电脑"
+    ],
+    "confirmedByAuthor": false
+  }
+}
