@@ -1,0 +1,56 @@
+{
+  "schema": 1,
+  "id": "mnito/factors-game",
+  "status": "indexed",
+  "repo": {
+    "url": "https://github.com/mnito/factors-game",
+    "repositoryId": 72055196,
+    "license": "MIT",
+    "forkOf": null
+  },
+  "release": {
+    "tag": "v1.0.2",
+    "commit": "aba7558f6aab203a2cc991ac4ae6da2439ef9aaa",
+    "immutable": false,
+    "asset": null,
+    "bytes": null,
+    "sha256": null,
+    "entry": "index.html"
+  },
+  "web": {
+    "url": "https://mnito.github.io/factors-game/",
+    "entrySha256": "3076a24022405de26ddf772de387e90308c3ea7b0b9be2287dd544b1c7189dc3",
+    "sameAsRelease": true
+  },
+  "measured": {
+    "checkedAt": "2026-12-23",
+    "engine": null,
+    "render": "canvas",
+    "input": [
+      "keyboard",
+      "mouse",
+      "touch"
+    ],
+    "audio": false,
+    "saves": true,
+    "unpackedBytes": 277440,
+    "firstFrameMs": 85,
+    "externalRequests": [],
+    "errors": 0
+  },
+  "authored": {
+    "title": {
+      "zh": "因数游戏",
+      "en": "Factors Game"
+    },
+    "summary": {
+      "zh": "带着一个数字往下走：碰到它的因数就除，碰到别的数就加，想办法让它尽量接近 1。",
+      "en": "Move your number down the board. Factors divide it, everything else adds to it. Get as close to 1 as you can."
+    },
+    "tags": [
+      "益智",
+      "数学"
+    ],
+    "confirmedByAuthor": false
+  }
+}
