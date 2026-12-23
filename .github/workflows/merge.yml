@@ -1,0 +1,40 @@
+name: Merge checked entries
+
+on:
+  workflow_run:
+    workflows: [Check entries]
+    types: [completed]
+
+# This one can write, so it never runs a game or anything from the pull request.
+# It looks up the change, the submitter and the locked version again before merging.
+permissions:
+  contents: write
+  pull-requests: read
+
+concurrency:
+  group: merge
+  queue: max
+
+jobs:
+  merge:
+    name: Merge if the author registered it
+    if: ${{ github.event.workflow_run.event == 'pull_request' && github.event.workflow_run.conclusion == 'success' }}
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          repository: dboy1981/Wishplay
+          ref: 45756b0ae1cab3aa8d1c69c1f239afb166675770
+          persist-credentials: false
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version: '22.x'
+          package-manager-cache: false
+      - run: npm ci --ignore-scripts --omit=dev
+      - name: Merge
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+        run: |
+          echo "::stop-commands::$(uuidgen)"
+          node packages/registry/workflow.js merge

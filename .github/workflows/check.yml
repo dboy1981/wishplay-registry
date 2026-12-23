@@ -1,0 +1,37 @@
+name: Check entries
+
+on:
+  pull_request:
+    branches: [main]
+
+# Anyone can trigger this, so it gets a read-only token, no secrets, and never checks out files from the pull request.
+permissions:
+  contents: read
+
+concurrency:
+  group: check-${{ github.event.pull_request.number }}
+  cancel-in-progress: true
+
+jobs:
+  check:
+    name: Rebuild and compare
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          repository: dboy1981/Wishplay
+          ref: 45756b0ae1cab3aa8d1c69c1f239afb166675770
+          persist-credentials: false
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version: '22.x'
+          package-manager-cache: false
+      - run: npm ci --ignore-scripts --omit=dev
+      - name: Rebuild the changed entries and compare
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+        # Parts of the output come from game authors, so GitHub must not read workflow commands from it.
+        run: |
+          echo "::stop-commands::$(uuidgen)"
+          node packages/registry/workflow.js check
