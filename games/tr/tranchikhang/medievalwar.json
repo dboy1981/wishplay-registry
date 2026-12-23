@@ -1,0 +1,58 @@
+{
+  "schema": 1,
+  "id": "tranchikhang/MedievalWar",
+  "status": "indexed",
+  "repo": {
+    "url": "https://github.com/tranchikhang/MedievalWar",
+    "repositoryId": 195408829,
+    "license": "MIT",
+    "forkOf": null
+  },
+  "release": {
+    "tag": null,
+    "commit": "254cf0735bf62a2453e28c2cac76c0f900d77d34",
+    "immutable": false,
+    "asset": null,
+    "bytes": null,
+    "sha256": null,
+    "entry": "index.html"
+  },
+  "web": {
+    "url": "https://tranchikhang.github.io/MedievalWar/",
+    "entrySha256": "b8a9c4da60e0b69d6fb2354179e642bf7365874646452ed97d324be61061341c",
+    "sameAsRelease": true
+  },
+  "measured": {
+    "checkedAt": "2026-12-23",
+    "engine": {
+      "name": "phaser",
+      "version": "3.18.1"
+    },
+    "render": "webgl",
+    "input": [
+      "keyboard",
+      "mouse",
+      "touch"
+    ],
+    "audio": false,
+    "saves": false,
+    "unpackedBytes": 6020756,
+    "firstFrameMs": 334,
+    "externalRequests": [],
+    "errors": 0
+  },
+  "authored": {
+    "title": {
+      "zh": "中世纪战争",
+      "en": "Medieval War"
+    },
+    "summary": {
+      "zh": "指挥小队轮流行动的策略战棋"
+    },
+    "tags": [
+      "策略",
+      "回合制"
+    ],
+    "confirmedByAuthor": false
+  }
+}
