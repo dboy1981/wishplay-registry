@@ -35,7 +35,7 @@
       "touch"
     ],
     "audio": false,
-    "saves": false,
+    "saves": true,
     "unpackedBytes": 6020756,
     "firstFrameMs": 334,
     "externalRequests": [],
