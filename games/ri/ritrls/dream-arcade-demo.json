@@ -1,0 +1,57 @@
+{
+  "schema": 1,
+  "id": "Ritrls/dream-arcade-demo",
+  "status": "indexed",
+  "repo": {
+    "url": "https://github.com/Ritrls/dream-arcade-demo",
+    "repositoryId": 1444361595,
+    "license": "MIT",
+    "forkOf": null
+  },
+  "release": {
+    "tag": null,
+    "commit": "a29faac6b263d3bfa041410fc439047789f7e6fd",
+    "immutable": false,
+    "asset": null,
+    "bytes": null,
+    "sha256": null,
+    "entry": "index.html"
+  },
+  "web": {
+    "url": "https://ritrls.github.io/dream-arcade-demo/",
+    "entrySha256": "c1c5eed4cb848b6b7d0580cc6f76e484e430336345a6c86a66ed3eae1b56c17a",
+    "sameAsRelease": true
+  },
+  "measured": {
+    "checkedAt": "2026-12-23",
+    "engine": null,
+    "render": "canvas",
+    "input": [
+      "keyboard",
+      "mouse",
+      "touch"
+    ],
+    "audio": false,
+    "saves": true,
+    "unpackedBytes": 5709359,
+    "firstFrameMs": 233,
+    "externalRequests": [],
+    "errors": 0
+  },
+  "authored": {
+    "title": {
+      "zh": "造梦街机",
+      "en": "Dream Arcade"
+    },
+    "summary": {
+      "zh": "三种小玩法合在一起：五路塔防、150 秒即时战略、点击挖矿。中文界面，不用注册。",
+      "en": "Three small games in one: five-lane tower defense, a 150-second RTS and a mining clicker. No sign-up. The interface is in Chinese."
+    },
+    "tags": [
+      "塔防",
+      "即时战略",
+      "放置"
+    ],
+    "confirmedByAuthor": false
+  }
+}
