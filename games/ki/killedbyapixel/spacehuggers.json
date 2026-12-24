@@ -10,7 +10,8 @@
   },
   "release": {
     "tag": null,
-    "commit": "c31a5aaa116842bed4b7385921eaef54dea9681d",
+    "branch": "js13k",
+    "commit": "7540ddad40cd7c2bcc6a57b1d37d9f0e94bcc237",
     "immutable": false,
     "asset": null,
     "bytes": null,
@@ -20,7 +21,7 @@
   "web": {
     "url": "https://killedbyapixel.github.io/SpaceHuggers/",
     "entrySha256": "a8c06cf354f7c00c1fd66ff7b2c8d1910b27e76bf6831d883dab2fe8bd549201",
-    "sameAsRelease": false
+    "sameAsRelease": true
   },
   "measured": {
     "checkedAt": "2026-12-24",
@@ -28,12 +29,13 @@
     "render": "canvas",
     "input": [
       "keyboard",
-      "mouse"
+      "mouse",
+      "touch"
     ],
     "audio": true,
     "saves": false,
-    "unpackedBytes": 311454,
-    "firstFrameMs": 712,
+    "unpackedBytes": 18919,
+    "firstFrameMs": 1032,
     "externalRequests": [],
     "errors": 0
   },
