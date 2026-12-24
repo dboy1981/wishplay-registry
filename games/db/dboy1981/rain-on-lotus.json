@@ -1,0 +1,64 @@
+{
+  "schema": 1,
+  "id": "dboy1981/rain-on-lotus",
+  "status": "listed",
+  "repo": {
+    "url": "https://github.com/dboy1981/rain-on-lotus",
+    "repositoryId": 1510499057,
+    "license": "MIT",
+    "forkOf": null
+  },
+  "release": {
+    "tag": "v1.0.0",
+    "commit": "1278b51e3c41c7abbac3dfaabd6eb114350a889f",
+    "immutable": true,
+    "asset": "rain-on-lotus-v1.0.0.zip",
+    "bytes": 145482,
+    "sha256": "41df464946dfa74591853098d7bf946be0efc2037bff291aa15b1db5bd9c942b",
+    "entry": "index.html"
+  },
+  "web": {
+    "url": "https://dboy1981.github.io/rain-on-lotus/",
+    "entrySha256": "6cf1342807240c5f3b1bbedb59f042cd17a5d2b8916416851998f69f08b6f708",
+    "sameAsRelease": true
+  },
+  "measured": {
+    "checkedAt": "2026-12-24",
+    "engine": null,
+    "render": "canvas",
+    "input": [
+      "keyboard",
+      "mouse",
+      "touch"
+    ],
+    "audio": true,
+    "saves": true,
+    "unpackedBytes": 257439,
+    "firstFrameMs": 558,
+    "externalRequests": [],
+    "errors": 0
+  },
+  "authored": {
+    "title": {
+      "zh": "听雨",
+      "en": "Rain on Lotus"
+    },
+    "summary": {
+      "zh": "雨落进荷塘，每一滴都是一个音。落到荷叶上的时候点下去，就弹出《茉莉花》《送别》和一场骤雨。",
+      "en": "Rain falls on a lotus pond, and every drop is a note. Tap as each one lands on a leaf to play Jasmine Flower, Farewell and a summer storm."
+    },
+    "tags": [
+      "音乐",
+      "节奏",
+      "水墨",
+      "国风",
+      "古筝"
+    ],
+    "devices": [
+      "phone",
+      "computer"
+    ],
+    "assetsLicense": "OFL-1.1",
+    "confirmedByAuthor": true
+  }
+}
