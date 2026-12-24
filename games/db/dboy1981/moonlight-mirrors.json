@@ -1,0 +1,63 @@
+{
+  "schema": 1,
+  "id": "dboy1981/moonlight-mirrors",
+  "status": "listed",
+  "repo": {
+    "url": "https://github.com/dboy1981/moonlight-mirrors",
+    "repositoryId": 1510352739,
+    "license": "MIT",
+    "forkOf": null
+  },
+  "release": {
+    "tag": "v1.0.0",
+    "commit": "62619e46e592a528e1abfd7c6a56bd22eeb27dc7",
+    "immutable": true,
+    "asset": "moonlight-mirrors-v1.0.0.zip",
+    "bytes": 49005,
+    "sha256": "a4706224a4d415f4ebac47ee3ecedb35b1f858d0719afaa9bea922260755d73d",
+    "entry": "index.html"
+  },
+  "web": {
+    "url": "https://dboy1981.github.io/moonlight-mirrors/",
+    "entrySha256": "0f6f3f783733f8742467bc89aae7fd6e1a9c60c0d1c0e9233f6edb4a62d32170",
+    "sameAsRelease": true
+  },
+  "measured": {
+    "checkedAt": "2026-12-24",
+    "engine": null,
+    "render": "canvas",
+    "input": [
+      "keyboard",
+      "mouse",
+      "touch"
+    ],
+    "audio": true,
+    "saves": true,
+    "unpackedBytes": 117051,
+    "firstFrameMs": 2126,
+    "externalRequests": [],
+    "errors": 0
+  },
+  "authored": {
+    "title": {
+      "zh": "引月",
+      "en": "Moonlight Mirrors"
+    },
+    "summary": {
+      "zh": "夜里的园子，推动铜镜让月光拐弯，照开每一朵昙花。24 关，不限时，可以一直撤销，卡住了有提示。",
+      "en": "Push bronze mirrors around a night garden to bend the moonlight until every flower blooms. 24 puzzles, no timer, unlimited undo, hints when you are stuck."
+    },
+    "tags": [
+      "解谜",
+      "推箱子",
+      "国风",
+      "放松"
+    ],
+    "devices": [
+      "phone",
+      "computer"
+    ],
+    "assetsLicense": "CC0-1.0",
+    "confirmedByAuthor": true
+  }
+}
