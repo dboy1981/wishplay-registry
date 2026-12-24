@@ -1,0 +1,65 @@
+{
+  "schema": 1,
+  "id": "dboy1981/lantern-courier",
+  "status": "listed",
+  "repo": {
+    "url": "https://github.com/dboy1981/lantern-courier",
+    "repositoryId": 1510178232,
+    "license": "MIT",
+    "forkOf": null
+  },
+  "release": {
+    "tag": "v1.0.0",
+    "commit": "c767aea9d0fc64964dc9817ba2f0c3d89f6c905b",
+    "immutable": true,
+    "asset": "lantern-courier-v1.0.0.zip",
+    "bytes": 546279,
+    "sha256": "2c327afbef92c8be14db7906c054bf2fa6fd77882d219a327a2dbf8a30d5a611",
+    "entry": "index.html"
+  },
+  "web": {
+    "url": "https://dboy1981.github.io/lantern-courier/",
+    "entrySha256": "eb9e4ef0d344af7c0a2b75122c7bc3be82755a2ad0748d1c857304a7a4ee6c00",
+    "sameAsRelease": true
+  },
+  "measured": {
+    "checkedAt": "2026-12-24",
+    "engine": {
+      "name": "phaser",
+      "version": "4.3.0"
+    },
+    "render": "webgl",
+    "input": [
+      "keyboard",
+      "mouse",
+      "touch"
+    ],
+    "audio": true,
+    "saves": true,
+    "unpackedBytes": 1745690,
+    "firstFrameMs": 323,
+    "externalRequests": [],
+    "errors": 0
+  },
+  "authored": {
+    "title": {
+      "zh": "灯笼信使",
+      "en": "Lantern Courier"
+    },
+    "summary": {
+      "zh": "天黑以后提着灯笼送信。把八封信送到八户人家，躲开影子，别让灯油烧完。",
+      "en": "Deliver eight letters by lantern light. Dodge the shadows and do not let your oil run out."
+    },
+    "tags": [
+      "像素",
+      "送信",
+      "躲避"
+    ],
+    "devices": [
+      "phone",
+      "computer"
+    ],
+    "assetsLicense": "CC0-1.0",
+    "confirmedByAuthor": true
+  }
+}
