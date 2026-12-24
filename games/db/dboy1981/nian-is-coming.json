@@ -1,0 +1,63 @@
+{
+  "schema": 1,
+  "id": "dboy1981/nian-is-coming",
+  "status": "listed",
+  "repo": {
+    "url": "https://github.com/dboy1981/nian-is-coming",
+    "repositoryId": 1510466305,
+    "license": "MIT",
+    "forkOf": null
+  },
+  "release": {
+    "tag": "v1.0.0",
+    "commit": "c3c68ff698e4716876564257fd5fb78d97b09e84",
+    "immutable": true,
+    "asset": "nian-is-coming-v1.0.0.zip",
+    "bytes": 758318,
+    "sha256": "733db363cbc1398ba8fd28e09236a2cfb217a1f4b800f4190ed2ff8910468281",
+    "entry": "index.html"
+  },
+  "web": {
+    "url": "https://dboy1981.github.io/nian-is-coming/",
+    "entrySha256": "a99780a4ad6053d4f10862e7ae71608118ba8038ee02791295c63fe539190a9a",
+    "sameAsRelease": true
+  },
+  "measured": {
+    "checkedAt": "2026-12-24",
+    "engine": null,
+    "render": "webgl",
+    "input": [
+      "keyboard",
+      "mouse",
+      "touch"
+    ],
+    "audio": true,
+    "saves": true,
+    "unpackedBytes": 2017367,
+    "firstFrameMs": 370,
+    "externalRequests": [],
+    "errors": 0
+  },
+  "authored": {
+    "title": {
+      "zh": "年来了",
+      "en": "Nian Is Coming"
+    },
+    "summary": {
+      "zh": "除夕夜，年兽一群群下山。在雪路边摆上爆竹、灯笼、铜锣和烟花，守住村口，守到零点。",
+      "en": "It is New Year's Eve and the Nian beasts are coming down the mountain. Line the snowy road with firecrackers, lanterns, gongs and fireworks, and hold the village gate until midnight."
+    },
+    "tags": [
+      "塔防",
+      "策略",
+      "像素",
+      "春节"
+    ],
+    "devices": [
+      "phone",
+      "computer"
+    ],
+    "assetsLicense": "CC0-1.0",
+    "confirmedByAuthor": true
+  }
+}
