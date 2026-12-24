@@ -15,26 +15,25 @@
     "asset": null,
     "bytes": null,
     "sha256": null,
-    "entry": "docs/play/index.html"
+    "entry": "docs/index.html"
   },
   "web": {
-    "url": "https://xzhisan.github.io/volt-4wd/play/",
-    "entrySha256": "a24d8eb62e80b2fbbf7cf509ebd3aff6db61941327dd501209c7b1f8d68f6db1",
+    "url": "https://xzhisan.github.io/volt-4wd/",
+    "entrySha256": "76ceaf460d3ef725b41872bac22c297dd1be4532422ea70980c43a2d368cbde2",
     "sameAsRelease": true
   },
   "measured": {
     "checkedAt": "2026-12-24",
     "engine": null,
-    "render": "webgl",
+    "render": "dom",
     "input": [
-      "keyboard",
       "mouse",
       "touch"
     ],
-    "audio": true,
-    "saves": true,
+    "audio": false,
+    "saves": false,
     "unpackedBytes": 18886320,
-    "firstFrameMs": 528,
+    "firstFrameMs": 92,
     "externalRequests": [],
     "errors": 0
   },
