@@ -1,0 +1,67 @@
+{
+  "schema": 1,
+  "id": "dboy1981/kitchen-riot",
+  "status": "listed",
+  "repo": {
+    "url": "https://github.com/dboy1981/kitchen-riot",
+    "repositoryId": 1510511085,
+    "license": "MIT",
+    "forkOf": null
+  },
+  "release": {
+    "tag": "v1.0.0",
+    "commit": "ac46184d61b7cf7dd222d821f36d332a91e7a5d2",
+    "immutable": true,
+    "asset": "kitchen-riot-v1.0.0.zip",
+    "bytes": 872464,
+    "sha256": "8cd5c6dabe859bbd4080d25e1c4dbe04012787850bc098cec5a619a9030006a9",
+    "entry": "index.html"
+  },
+  "web": {
+    "url": "https://dboy1981.github.io/kitchen-riot/",
+    "entrySha256": "16be663eb69aea23cd9d5e59ec9e919327100d5c12b2d64c6c5ce77d6e5b8255",
+    "sameAsRelease": true
+  },
+  "measured": {
+    "checkedAt": "2026-12-24",
+    "engine": {
+      "name": "phaser",
+      "version": "4.3.0"
+    },
+    "render": "webgl",
+    "input": [
+      "keyboard",
+      "mouse",
+      "touch"
+    ],
+    "audio": true,
+    "saves": true,
+    "unpackedBytes": 2188197,
+    "firstFrameMs": 329,
+    "externalRequests": [],
+    "errors": 0
+  },
+  "authored": {
+    "title": {
+      "zh": "食材暴走",
+      "en": "Kitchen Riot"
+    },
+    "summary": {
+      "zh": "打烊以后，厨房里的食材全活了。小厨师抄起菜刀边躲边打，攒鲜味学新招，撑过三分钟，收拾掉榴莲大王。",
+      "en": "After closing time, the ingredients come alive. Dodge as your cleavers fly, collect flavor to learn new moves, last three minutes, then take down the Durian King."
+    },
+    "tags": [
+      "动作",
+      "幸存者",
+      "像素",
+      "美食",
+      "Roguelite"
+    ],
+    "devices": [
+      "phone",
+      "computer"
+    ],
+    "assetsLicense": "CC0-1.0",
+    "confirmedByAuthor": true
+  }
+}
