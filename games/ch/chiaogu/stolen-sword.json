@@ -1,0 +1,61 @@
+{
+  "schema": 1,
+  "id": "chiaogu/stolen-sword",
+  "status": "indexed",
+  "repo": {
+    "url": "https://github.com/chiaogu/stolen-sword",
+    "repositoryId": 286938772,
+    "license": "MIT",
+    "forkOf": null
+  },
+  "release": {
+    "tag": null,
+    "branch": "gh-pages",
+    "commit": "6ec88c3540b214fa9cb28229f833b3b079cef6ef",
+    "immutable": false,
+    "asset": null,
+    "bytes": null,
+    "sha256": null,
+    "entry": "index.html"
+  },
+  "web": {
+    "url": "https://chiaogu.github.io/stolen-sword/",
+    "entrySha256": "f00915ec05c2a6d7ebbe45429a982ee3989d3cfb36fa77914593e8d9529a1637",
+    "sameAsRelease": true
+  },
+  "measured": {
+    "checkedAt": "2026-12-24",
+    "engine": null,
+    "render": "canvas",
+    "input": [
+      "mouse",
+      "touch"
+    ],
+    "audio": false,
+    "saves": true,
+    "unpackedBytes": 81987,
+    "firstFrameMs": 346,
+    "externalRequests": [],
+    "errors": 0
+  },
+  "authored": {
+    "title": {
+      "zh": "夺剑",
+      "en": "Stolen Sword"
+    },
+    "summary": {
+      "zh": "水墨竹林风格的极简动作平台游戏，单指即可游玩。在屏幕上按下拖动瞄准方向，松手让剑客在竹竿间飞跃斩击，电脑鼠标与手机触屏都能流畅操控。",
+      "en": "A minimalist ink-wash bamboo-forest action platformer played with one finger. Drag to aim and release to leap between stalks and strike. Works smoothly with both mouse and touch."
+    },
+    "tags": [
+      "动作",
+      "平台",
+      "国风"
+    ],
+    "devices": [
+      "phone",
+      "computer"
+    ],
+    "confirmedByAuthor": false
+  }
+}
