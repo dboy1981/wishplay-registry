@@ -1,0 +1,61 @@
+{
+  "schema": 1,
+  "id": "chenjunquan798/pixel-leap",
+  "status": "indexed",
+  "repo": {
+    "url": "https://github.com/chenjunquan798/pixel-leap",
+    "repositoryId": 1425353008,
+    "license": "MIT",
+    "forkOf": null
+  },
+  "release": {
+    "tag": null,
+    "commit": "d824cb1b905b543e2a102eed3e4d635d90826ff3",
+    "immutable": false,
+    "asset": null,
+    "bytes": null,
+    "sha256": null,
+    "entry": "index.html"
+  },
+  "web": {
+    "url": "https://chenjunquan798.github.io/pixel-leap/",
+    "entrySha256": "6364fd01b3a62a4e58950aa7032b1cd42783a7f22f39c1441ec98ad09706a349",
+    "sameAsRelease": true
+  },
+  "measured": {
+    "checkedAt": "2026-12-24",
+    "engine": null,
+    "render": "canvas",
+    "input": [
+      "keyboard",
+      "mouse",
+      "touch"
+    ],
+    "audio": true,
+    "saves": true,
+    "unpackedBytes": 616702,
+    "firstFrameMs": 332,
+    "externalRequests": [],
+    "errors": 0
+  },
+  "authored": {
+    "title": {
+      "zh": "像素跳跳乐",
+      "en": "Pixel Leap"
+    },
+    "summary": {
+      "zh": "小猫会自动往上跳，左右移动踩住平台、顺路吃星星，看能跳多高。",
+      "en": "A pixel cat bounces upward by itself. Steer left and right to land on platforms, grab stars and climb as high as you can."
+    },
+    "tags": [
+      "休闲",
+      "像素",
+      "跳跃"
+    ],
+    "devices": [
+      "phone",
+      "computer"
+    ],
+    "confirmedByAuthor": false
+  }
+}
