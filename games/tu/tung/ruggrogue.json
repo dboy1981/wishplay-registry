@@ -1,0 +1,61 @@
+{
+  "schema": 1,
+  "id": "tung/ruggrogue",
+  "status": "indexed",
+  "repo": {
+    "url": "https://github.com/tung/ruggrogue",
+    "repositoryId": 405905702,
+    "license": "MIT",
+    "forkOf": null
+  },
+  "release": {
+    "tag": null,
+    "branch": "gh-pages",
+    "commit": "4f53ec4b4894838a4fc74d915c9214a960c0fffc",
+    "immutable": false,
+    "asset": null,
+    "bytes": null,
+    "sha256": null,
+    "entry": "play/index.html"
+  },
+  "web": {
+    "url": "https://tung.github.io/ruggrogue/play/",
+    "entrySha256": "e31762409e6369d8f5be573905e5e50f733fe66d9fa41762dd631bb46a365682",
+    "sameAsRelease": true
+  },
+  "measured": {
+    "checkedAt": "2026-12-24",
+    "engine": null,
+    "render": "webgl",
+    "input": [
+      "keyboard",
+      "mouse",
+      "touch"
+    ],
+    "audio": false,
+    "saves": true,
+    "unpackedBytes": 11162833,
+    "firstFrameMs": 266,
+    "externalRequests": [],
+    "errors": 0
+  },
+  "authored": {
+    "title": {
+      "zh": "地牢漫游者",
+      "en": "RuggRogue"
+    },
+    "summary": {
+      "zh": "经典回合制地牢 Roguelike，探索随机生成的地下城、搜集装备并与怪物周旋，支持像素图块与 ASCII 切换和本地存档。用方向键或小键盘移动攻击、空格待机、I 开背包、回车下楼，适合电脑。",
+      "en": "A turn-based dungeon roguelike with procedural floors, loot, hunger, and saves. Move with arrows/numpad/vi keys, Space to wait, I for inventory, Enter for stairs. Best on a computer."
+    },
+    "tags": [
+      "Roguelike",
+      "地牢",
+      "回合制"
+    ],
+    "devices": [
+      "computer"
+    ],
+    "confirmedByAuthor": false
+  }
+}
