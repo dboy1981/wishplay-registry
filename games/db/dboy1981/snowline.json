@@ -1,0 +1,67 @@
+{
+  "schema": 1,
+  "id": "dboy1981/snowline",
+  "status": "listed",
+  "repo": {
+    "url": "https://github.com/dboy1981/snowline",
+    "repositoryId": 1510446837,
+    "license": "MIT",
+    "forkOf": null
+  },
+  "release": {
+    "tag": "v1.0.0",
+    "commit": "697d120c6c16276cb6dfadb2d8c39751c05d99ad",
+    "immutable": true,
+    "asset": "snowline-v1.0.0.zip",
+    "bytes": 553144,
+    "sha256": "409411e6839144faeb6519db5486a406fd37ecaff435135c90c9d60e5aaedd95",
+    "entry": "index.html"
+  },
+  "web": {
+    "url": "https://dboy1981.github.io/snowline/",
+    "entrySha256": "3da3395dc9edb84a77c474fd9b4888f4aefe69c140e169bb1b4a2facdccc198f",
+    "sameAsRelease": true
+  },
+  "measured": {
+    "checkedAt": "2026-12-24",
+    "engine": {
+      "name": "three",
+      "version": "r188"
+    },
+    "render": "webgl",
+    "input": [
+      "keyboard",
+      "mouse",
+      "touch"
+    ],
+    "audio": true,
+    "saves": true,
+    "unpackedBytes": 2445652,
+    "firstFrameMs": 466,
+    "externalRequests": [],
+    "errors": 0
+  },
+  "authored": {
+    "title": {
+      "zh": "雪线",
+      "en": "Snowline"
+    },
+    "summary": {
+      "zh": "太阳快落山了，雪崩就在身后。小狐狸踩着滑雪板，穿松林、飞跳台、钻峡谷，一路冲回亮着灯的村子。",
+      "en": "The sun is setting and an avalanche is right behind you. Ski a little fox through pine woods, big jumps and a narrow gorge, all the way home to the lights of the village."
+    },
+    "tags": [
+      "滑雪",
+      "竞速",
+      "3D",
+      "低多边形",
+      "冬天"
+    ],
+    "devices": [
+      "phone",
+      "computer"
+    ],
+    "assetsLicense": "CC0-1.0",
+    "confirmedByAuthor": true
+  }
+}
