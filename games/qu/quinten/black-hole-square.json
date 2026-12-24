@@ -1,0 +1,61 @@
+{
+  "schema": 1,
+  "id": "Quinten/black-hole-square",
+  "status": "indexed",
+  "repo": {
+    "url": "https://github.com/Quinten/black-hole-square",
+    "repositoryId": 395717282,
+    "license": "MIT",
+    "forkOf": null
+  },
+  "release": {
+    "tag": null,
+    "branch": "gh-pages",
+    "commit": "4865ba14ccf143b4d30117df0427932fe982a2f7",
+    "immutable": false,
+    "asset": null,
+    "bytes": null,
+    "sha256": null,
+    "entry": "index.html"
+  },
+  "web": {
+    "url": "https://quinten.github.io/black-hole-square/",
+    "entrySha256": "1236fde5d55c50c5dd679ec074f5d59694e561c5b563ae2fd21f3d6188daa335",
+    "sameAsRelease": true
+  },
+  "measured": {
+    "checkedAt": "2026-12-24",
+    "engine": null,
+    "render": "canvas",
+    "input": [
+      "mouse",
+      "touch"
+    ],
+    "audio": false,
+    "saves": true,
+    "unpackedBytes": 41604,
+    "firstFrameMs": 308,
+    "externalRequests": [],
+    "errors": 0
+  },
+  "authored": {
+    "title": {
+      "zh": "黑洞方块",
+      "en": "Black Hole Square"
+    },
+    "summary": {
+      "zh": "极简太空主题点击解谜游戏，点击带箭头的方块滑入黑洞，在限定步数内清空所有其他方块。左滑开始或跳关、右滑重置或回看旧关，电脑与手机触屏都适合。",
+      "en": "A minimalist space puzzle game: tap arrow squares to slide them into black holes within the move limit. Swipe left to start or skip, right to reset or go back. Great on phone and computer."
+    },
+    "tags": [
+      "解谜",
+      "益智",
+      "太空"
+    ],
+    "devices": [
+      "phone",
+      "computer"
+    ],
+    "confirmedByAuthor": false
+  }
+}
