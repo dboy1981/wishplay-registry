@@ -1,0 +1,82 @@
+name: Refresh entries
+
+on:
+  # Recheck registered games weekly (Mon ~09:30 Beijing time); read-only report, never auto-merges.
+  schedule:
+    - cron: '30 1 * * 1'
+  workflow_dispatch:
+    inputs:
+      only:
+        description: 'Optional owner/repo to recheck'
+        required: false
+        type: string
+
+permissions:
+  contents: read
+
+concurrency:
+  group: refresh
+  cancel-in-progress: true
+
+jobs:
+  refresh:
+    name: Recheck registered games
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          repository: dboy1981/Wishplay
+          ref: bd1963997764da27a8bbbcde4d474d4e52d285c9
+          persist-credentials: false
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          ref: main
+          path: registry
+          persist-credentials: false
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version: '22.x'
+          package-manager-cache: false
+      - run: npm ci --ignore-scripts --omit=dev
+      # Chrome draws nothing for text it has no font for, so a game with only Chinese on screen would look blank.
+      - name: Install CJK font
+        timeout-minutes: 5
+        run: |
+          for attempt in 1 2 3; do
+            if timeout 120 sudo apt-get -o Acquire::http::Timeout=30 -o Acquire::https::Timeout=30 update && timeout 120 sudo env DEBIAN_FRONTEND=noninteractive apt-get -o Acquire::http::Timeout=30 -o Acquire::https::Timeout=30 install -y --no-install-recommends --fix-missing fonts-noto-cjk; then
+              exit 0
+            fi
+            echo "apt-get attempt ${attempt} failed; retrying..." >&2
+            sleep 5
+          done
+          exit 1
+      - name: Recheck entries (read-only)
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+          ONLY_REPO: ${{ inputs.only }}
+        run: |
+          echo "::stop-commands::$(uuidgen)"
+          mkdir -p dist
+          args=(bin/wishplay.js refresh registry --out dist/refresh-report.json)
+          if [ -n "$ONLY_REPO" ]; then
+            args+=(--only "$ONLY_REPO")
+          fi
+          set +e
+          node "${args[@]}" | tee dist/refresh-summary.txt
+          code=${PIPESTATUS[0]}
+          set -e
+          {
+            echo "## 登记库复查报告"
+            echo ""
+            sed 's/^/    /' dist/refresh-summary.txt
+          } >> "$GITHUB_STEP_SUMMARY"
+          exit "$code"
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        if: always()
+        with:
+          name: refresh-report
+          path: |
+            dist/refresh-report.json
+            dist/refresh-summary.txt
+          retention-days: 14

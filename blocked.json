@@ -1,0 +1,14 @@
+[
+  {
+    "repositoryId": 1473742344,
+    "id": "siceloheaven-bit/mintmousse-console",
+    "reason": "页面诱导玩家复制执行 PowerShell 命令，禁止收录",
+    "blockedAt": "2026-12-24"
+  },
+  {
+    "repositoryId": 1473823107,
+    "id": "payaltariya89-alt/vli-tarot-arg",
+    "reason": "页面诱导玩家复制执行 PowerShell 命令，禁止收录",
+    "blockedAt": "2026-12-24"
+  }
+]
