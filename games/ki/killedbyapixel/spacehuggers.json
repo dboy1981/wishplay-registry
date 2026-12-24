@@ -1,0 +1,59 @@
+{
+  "schema": 1,
+  "id": "KilledByAPixel/SpaceHuggers",
+  "status": "indexed",
+  "repo": {
+    "url": "https://github.com/KilledByAPixel/SpaceHuggers",
+    "repositoryId": 405834339,
+    "license": "GPL-3.0",
+    "forkOf": null
+  },
+  "release": {
+    "tag": null,
+    "commit": "c31a5aaa116842bed4b7385921eaef54dea9681d",
+    "immutable": false,
+    "asset": null,
+    "bytes": null,
+    "sha256": null,
+    "entry": "index.html"
+  },
+  "web": {
+    "url": "https://killedbyapixel.github.io/SpaceHuggers/",
+    "entrySha256": "a8c06cf354f7c00c1fd66ff7b2c8d1910b27e76bf6831d883dab2fe8bd549201",
+    "sameAsRelease": false
+  },
+  "measured": {
+    "checkedAt": "2026-12-24",
+    "engine": null,
+    "render": "canvas",
+    "input": [
+      "keyboard",
+      "mouse"
+    ],
+    "audio": true,
+    "saves": false,
+    "unpackedBytes": 311454,
+    "firstFrameMs": 712,
+    "externalRequests": [],
+    "errors": 0
+  },
+  "authored": {
+    "title": {
+      "zh": "太空拥抱者",
+      "en": "Space Huggers"
+    },
+    "summary": {
+      "zh": "横版动作射击，地形几乎都能打碎，一关一关清剿外星基地。用 WASD 移动，Z 射击，X 翻滚，C 扔手雷，适合电脑。",
+      "en": "A run-and-gun roguelike platformer with destructible terrain. Move with WASD, shoot with Z, roll with X and throw grenades with C. Best on a computer."
+    },
+    "tags": [
+      "动作",
+      "射击",
+      "像素"
+    ],
+    "devices": [
+      "computer"
+    ],
+    "confirmedByAuthor": false
+  }
+}
