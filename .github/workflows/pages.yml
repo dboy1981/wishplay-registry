@@ -30,7 +30,7 @@ jobs:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           repository: dboy1981/Wishplay
-          ref: bbde9e2e72daaede82b78e3de7f6c3ba7e0c6d63
+          ref: 1d806cb95ceb0e0c908315efb98411b264f133b7
           persist-credentials: false
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
@@ -49,7 +49,17 @@ jobs:
           key: covers-${{ hashFiles('registry/games/**') }}
           restore-keys: covers-
       # Chrome draws nothing for text it has no font for, so Chinese would be missing from the pictures.
-      - run: sudo apt-get update && sudo apt-get install -y --no-install-recommends fonts-noto-cjk
+      - name: Install CJK font
+        timeout-minutes: 5
+        run: |
+          for attempt in 1 2 3; do
+            if timeout 120 sudo apt-get -o Acquire::http::Timeout=30 -o Acquire::https::Timeout=30 update && timeout 120 sudo env DEBIAN_FRONTEND=noninteractive apt-get -o Acquire::http::Timeout=30 -o Acquire::https::Timeout=30 install -y --no-install-recommends --fix-missing fonts-noto-cjk; then
+              exit 0
+            fi
+            echo "apt-get attempt ${attempt} failed; retrying..." >&2
+            sleep 5
+          done
+          exit 1
       - name: Play the new games and take covers
         env:
           GITHUB_TOKEN: ${{ github.token }}
@@ -75,7 +85,7 @@ jobs:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           repository: dboy1981/Wishplay
-          ref: bbde9e2e72daaede82b78e3de7f6c3ba7e0c6d63
+          ref: 1d806cb95ceb0e0c908315efb98411b264f133b7
           persist-credentials: false
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
