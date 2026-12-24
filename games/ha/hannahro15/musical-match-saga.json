@@ -1,0 +1,61 @@
+{
+  "schema": 1,
+  "id": "hannahro15/Musical-Match-Saga",
+  "status": "indexed",
+  "repo": {
+    "url": "https://github.com/hannahro15/Musical-Match-Saga",
+    "repositoryId": 1110235258,
+    "license": "MIT",
+    "forkOf": null
+  },
+  "release": {
+    "tag": null,
+    "commit": "beeff422f61f226c3015c3bcb54882758dd2580c",
+    "immutable": false,
+    "asset": null,
+    "bytes": null,
+    "sha256": null,
+    "entry": "index.html"
+  },
+  "web": {
+    "url": "https://hannahro15.github.io/Musical-Match-Saga/",
+    "entrySha256": "7bad99225e10a37f745e0f15d34ce216538e1eb7cbb51a6abc091088a10d558c",
+    "sameAsRelease": true
+  },
+  "measured": {
+    "checkedAt": "2026-12-24",
+    "engine": null,
+    "render": "dom",
+    "input": [
+      "keyboard",
+      "mouse",
+      "touch"
+    ],
+    "audio": false,
+    "saves": true,
+    "unpackedBytes": 2022372,
+    "firstFrameMs": 88,
+    "externalRequests": [],
+    "errors": 0
+  },
+  "authored": {
+    "title": {
+      "zh": "音乐三消",
+      "en": "Musical Match Saga"
+    },
+    "summary": {
+      "zh": "交换相邻的乐器凑成三个一排，在步数和时间用完前完成目标，一共 20 关。界面是英文。",
+      "en": "Swap neighbouring instruments to line up three or more and meet each goal before you run out of moves or time. 20 levels."
+    },
+    "tags": [
+      "益智",
+      "三消",
+      "休闲"
+    ],
+    "devices": [
+      "phone",
+      "computer"
+    ],
+    "confirmedByAuthor": false
+  }
+}
