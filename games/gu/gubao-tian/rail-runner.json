@@ -1,0 +1,60 @@
+{
+  "schema": 1,
+  "id": "Gubao-tian/rail-runner",
+  "status": "indexed",
+  "repo": {
+    "url": "https://github.com/Gubao-tian/rail-runner",
+    "repositoryId": 1426659213,
+    "license": "MIT",
+    "forkOf": null
+  },
+  "release": {
+    "tag": null,
+    "commit": "1b50bb4679589c941203b16f1beaf92558e514bf",
+    "immutable": false,
+    "asset": null,
+    "bytes": null,
+    "sha256": null,
+    "entry": "index.html"
+  },
+  "web": {
+    "url": "https://gubao-tian.github.io/rail-runner/",
+    "entrySha256": "afa44b4c569c57d54fed5477eedd3d671dfb986d93494eff4e2705f42302262e",
+    "sameAsRelease": true
+  },
+  "measured": {
+    "checkedAt": "2026-12-24",
+    "engine": null,
+    "render": "canvas",
+    "input": [
+      "keyboard",
+      "mouse",
+      "touch"
+    ],
+    "audio": true,
+    "saves": true,
+    "unpackedBytes": 1270532,
+    "firstFrameMs": 353,
+    "externalRequests": [],
+    "errors": 0
+  },
+  "authored": {
+    "title": {
+      "zh": "轨道无限跑酷",
+      "en": "Rail Runner"
+    },
+    "summary": {
+      "zh": "在三条轨道上一直往前跑，跳过矮的、滑过高的，堵住就换道。撞上后会告诉你错在哪里。",
+      "en": "An endless three-lane runner. Jump low obstacles, slide under high ones and switch lanes. After a crash it tells you what went wrong."
+    },
+    "tags": [
+      "跑酷",
+      "休闲"
+    ],
+    "devices": [
+      "phone",
+      "computer"
+    ],
+    "confirmedByAuthor": false
+  }
+}
