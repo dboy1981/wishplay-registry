@@ -9,12 +9,12 @@
     "forkOf": null
   },
   "release": {
-    "tag": "v1.0.0",
-    "commit": "697d120c6c16276cb6dfadb2d8c39751c05d99ad",
+    "tag": "v1.0.1",
+    "commit": "c2181745792adfe0e75feb956139363e6275e570",
     "immutable": true,
-    "asset": "snowline-v1.0.0.zip",
-    "bytes": 553144,
-    "sha256": "409411e6839144faeb6519db5486a406fd37ecaff435135c90c9d60e5aaedd95",
+    "asset": "snowline-v1.0.1.zip",
+    "bytes": 553297,
+    "sha256": "69f6c315ed7f0040088d6ff318a7b37f90c6966ca2e4081c7ea770777172847d",
     "entry": "index.html"
   },
   "web": {
@@ -23,7 +23,7 @@
     "sameAsRelease": true
   },
   "measured": {
-    "checkedAt": "2026-12-24",
+    "checkedAt": "2026-12-25",
     "engine": {
       "name": "three",
       "version": "r188"
@@ -36,8 +36,8 @@
     ],
     "audio": true,
     "saves": true,
-    "unpackedBytes": 2445652,
-    "firstFrameMs": 466,
+    "unpackedBytes": 2445977,
+    "firstFrameMs": 469,
     "externalRequests": [],
     "errors": 0
   },
