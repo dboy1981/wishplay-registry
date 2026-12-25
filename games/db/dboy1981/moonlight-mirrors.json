@@ -9,12 +9,12 @@
     "forkOf": null
   },
   "release": {
-    "tag": "v1.0.1",
-    "commit": "7f14bf5ad11959d3a44559db90e32c10977db055",
+    "tag": "v1.0.2",
+    "commit": "13e1343376fdf25ad92333b38817975ac3149a79",
     "immutable": true,
-    "asset": "moonlight-mirrors-v1.0.1.zip",
-    "bytes": 49221,
-    "sha256": "06d4cfaf5039336de1d83ec840b5650af4695962b614ae967297552f7a7ce5ba",
+    "asset": "moonlight-mirrors-v1.0.2.zip",
+    "bytes": 49849,
+    "sha256": "c7a2d1da2f392f4e69efbe2b784aefdeb8f7cd7d00108a364d663187f2a54d27",
     "entry": "index.html"
   },
   "web": {
@@ -23,7 +23,7 @@
     "sameAsRelease": true
   },
   "measured": {
-    "checkedAt": "2026-12-24",
+    "checkedAt": "2026-12-25",
     "engine": null,
     "render": "canvas",
     "input": [
@@ -33,8 +33,8 @@
     ],
     "audio": true,
     "saves": true,
-    "unpackedBytes": 117495,
-    "firstFrameMs": 477,
+    "unpackedBytes": 118753,
+    "firstFrameMs": 506,
     "externalRequests": [],
     "errors": 0
   },
