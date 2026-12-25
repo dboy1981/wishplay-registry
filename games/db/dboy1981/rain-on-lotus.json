@@ -9,12 +9,12 @@
     "forkOf": null
   },
   "release": {
-    "tag": "v1.0.0",
-    "commit": "1278b51e3c41c7abbac3dfaabd6eb114350a889f",
+    "tag": "v1.0.1",
+    "commit": "7dfc4426525f8dcfe46099b56db0b3b44ff1d5df",
     "immutable": true,
-    "asset": "rain-on-lotus-v1.0.0.zip",
-    "bytes": 145482,
-    "sha256": "41df464946dfa74591853098d7bf946be0efc2037bff291aa15b1db5bd9c942b",
+    "asset": "rain-on-lotus-v1.0.1.zip",
+    "bytes": 145689,
+    "sha256": "666e036dea44b35f226af0f37e91a1f9657b571b3af0187c87b4442382c244cd",
     "entry": "index.html"
   },
   "web": {
@@ -23,7 +23,7 @@
     "sameAsRelease": true
   },
   "measured": {
-    "checkedAt": "2026-12-24",
+    "checkedAt": "2026-12-25",
     "engine": null,
     "render": "canvas",
     "input": [
@@ -33,8 +33,8 @@
     ],
     "audio": true,
     "saves": true,
-    "unpackedBytes": 257439,
-    "firstFrameMs": 558,
+    "unpackedBytes": 257847,
+    "firstFrameMs": 563,
     "externalRequests": [],
     "errors": 0
   },
