@@ -1,0 +1,60 @@
+{
+  "schema": 1,
+  "id": "dboy1981/fogbound",
+  "status": "listed",
+  "repo": {
+    "url": "https://github.com/dboy1981/fogbound",
+    "repositoryId": 1512166784,
+    "license": "MIT",
+    "forkOf": null
+  },
+  "release": {
+    "tag": "v1.0.0",
+    "commit": "8474e9dd9ee4f498e252e9cf4c463a7a13b81e93",
+    "immutable": false,
+    "asset": "fogbound-v1.0.0.zip",
+    "bytes": 69355,
+    "sha256": "3413515c65bc7d1e4e8d9377c53f647f3b7ac594bcae235ec73a6cb6133e6c62",
+    "entry": "index.html"
+  },
+  "web": {
+    "url": "https://dboy1981.github.io/fogbound/",
+    "entrySha256": "f5f31da909d75ecaafdd8ff94206ab9a97eec4a1240b09cf0dd2736b8236551c",
+    "sameAsRelease": true
+  },
+  "measured": {
+    "checkedAt": "2026-12-26",
+    "engine": null,
+    "render": "canvas",
+    "input": [
+      "keyboard",
+      "mouse",
+      "touch"
+    ],
+    "audio": false,
+    "saves": true,
+    "unpackedBytes": 123592,
+    "firstFrameMs": 371,
+    "externalRequests": [],
+    "errors": 0
+  },
+  "authored": {
+    "title": {
+      "zh": "雾海突围"
+    },
+    "summary": {
+      "zh": "驾驶战舰躲避落弹，锁定敌舰持续炮击，用重炮齐射突破三舰封锁。"
+    },
+    "tags": [
+      "海战",
+      "动作",
+      "单人"
+    ],
+    "devices": [
+      "phone",
+      "computer"
+    ],
+    "assetsLicense": "CC0-1.0",
+    "confirmedByAuthor": true
+  }
+}
