@@ -21,7 +21,7 @@ jobs:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           repository: dboy1981/Wishplay
-          ref: e560baea1620742d5608ad6bcfe3bf4bf2ddadae
+          ref: cb250567bc26cd20208b00d78eb2c55af9422c88
           persist-credentials: false
       - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
         with:
