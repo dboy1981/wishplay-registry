@@ -30,7 +30,7 @@ jobs:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           repository: dboy1981/Wishplay
-          ref: 2c8e1a685043cec6c758c7a08a4eef6263bcd560
+          ref: 4987e2e10caa2eb32263ce1a577910e68a4a064e
           persist-credentials: false
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
@@ -85,7 +85,7 @@ jobs:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           repository: dboy1981/Wishplay
-          ref: 2c8e1a685043cec6c758c7a08a4eef6263bcd560
+          ref: 4987e2e10caa2eb32263ce1a577910e68a4a064e
           persist-credentials: false
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
