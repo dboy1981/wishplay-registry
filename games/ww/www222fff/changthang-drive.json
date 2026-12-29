@@ -1,0 +1,59 @@
+{
+  "schema": 1,
+  "id": "www222fff/changthang-drive",
+  "status": "indexed",
+  "repo": {
+    "url": "https://github.com/www222fff/changthang-drive",
+    "repositoryId": 1512017572,
+    "license": "ISC",
+    "forkOf": null
+  },
+  "release": {
+    "tag": "v1.0.0",
+    "commit": "6059aba3ea2677189c24f1100e8d0087656e99a2",
+    "immutable": false,
+    "asset": "changthang-drive.html",
+    "bytes": 8064931,
+    "sha256": "984fd49231b0a2bbc5a7b428cd6d39804199bdcddea5db6ad7d5b3f8e8c2438c",
+    "entry": "index.html"
+  },
+  "measured": {
+    "checkedAt": "2026-12-29",
+    "engine": {
+      "name": "three",
+      "version": "r180"
+    },
+    "render": "webgl",
+    "input": [
+      "keyboard",
+      "mouse",
+      "touch"
+    ],
+    "audio": true,
+    "saves": false,
+    "unpackedBytes": 8064931,
+    "firstFrameMs": 2322,
+    "externalRequests": [],
+    "errors": 0
+  },
+  "authored": {
+    "title": {
+      "zh": "羌塘无人区",
+      "en": "Changthang Drive"
+    },
+    "summary": {
+      "zh": "沿高原湖岸开越野车，穿过北岸垭口的经幡。用 WASD 或方向键驾驶，空格拉手刹，C 切换驾驶舱视角，R 回到路上。",
+      "en": "Drive along a high-altitude lake to the north pass. Use WASD or the arrow keys to drive, Space to brake, C to switch views and R to return to the track."
+    },
+    "tags": [
+      "驾驶",
+      "越野",
+      "3D",
+      "模拟"
+    ],
+    "devices": [
+      "computer"
+    ],
+    "confirmedByAuthor": false
+  }
+}
