@@ -1,0 +1,55 @@
+{
+  "schema": 1,
+  "id": "jackrugile/spacepi-js13k",
+  "status": "indexed",
+  "repo": {
+    "url": "https://github.com/jackrugile/spacepi-js13k",
+    "repositoryId": 5662912,
+    "license": "MIT",
+    "forkOf": null
+  },
+  "release": {
+    "tag": null,
+    "commit": "f207e01a340d932acb04fe8b33ebc53b294f7b37",
+    "immutable": false,
+    "asset": null,
+    "bytes": null,
+    "sha256": null,
+    "entry": "index.html"
+  },
+  "measured": {
+    "checkedAt": "2026-12-30",
+    "engine": null,
+    "render": "canvas",
+    "input": [
+      "keyboard",
+      "mouse",
+      "touch"
+    ],
+    "audio": false,
+    "saves": true,
+    "unpackedBytes": 204015,
+    "firstFrameMs": 304,
+    "externalRequests": [],
+    "errors": 0
+  },
+  "authored": {
+    "title": {
+      "zh": "太空防线",
+      "en": "SpacePi"
+    },
+    "summary": {
+      "zh": "用鼠标拖出一道道防线，挡住飞来的红线，保护中间的基地长大。攒钱升级，一共 13 关，考验眼疾手快。",
+      "en": "Drag the mouse to draw lines that block incoming enemy lines while your base grows. Earn coins for upgrades across 13 levels."
+    },
+    "tags": [
+      "防守",
+      "反应",
+      "太空"
+    ],
+    "devices": [
+      "computer"
+    ],
+    "confirmedByAuthor": false
+  }
+}
