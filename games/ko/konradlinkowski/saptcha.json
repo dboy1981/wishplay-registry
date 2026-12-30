@@ -1,0 +1,61 @@
+{
+  "schema": 1,
+  "id": "KonradLinkowski/Saptcha",
+  "status": "indexed",
+  "repo": {
+    "url": "https://github.com/KonradLinkowski/Saptcha",
+    "repositoryId": 202585142,
+    "license": "MIT",
+    "forkOf": null
+  },
+  "release": {
+    "tag": null,
+    "commit": "25352c975e72fcf1a1b26d2ee893dc19178dc63b",
+    "immutable": false,
+    "asset": null,
+    "bytes": null,
+    "sha256": null,
+    "entry": "index.html"
+  },
+  "web": {
+    "url": "https://konradlinkowski.github.io/Saptcha/",
+    "entrySha256": "5efd675206521f55d10e8d06c6371cb5f15e8a99639382d224317bafb7effcdd",
+    "sameAsRelease": true
+  },
+  "measured": {
+    "checkedAt": "2026-12-30",
+    "engine": null,
+    "render": "dom",
+    "input": [
+      "keyboard",
+      "mouse",
+      "touch"
+    ],
+    "audio": false,
+    "saves": true,
+    "unpackedBytes": 690217,
+    "firstFrameMs": 64,
+    "externalRequests": [],
+    "errors": 0
+  },
+  "authored": {
+    "title": {
+      "zh": "反向验证码",
+      "en": "Saptcha"
+    },
+    "summary": {
+      "zh": "这次轮到你给验证码系统打工：按题目把对应的小动物全选出来再确认，选对加分、选错扣分，分数够了会出现新动物。",
+      "en": "You are the one working behind the captcha. Pick every picture that matches the named animal, then verify. Points unlock new animals."
+    },
+    "tags": [
+      "休闲",
+      "找图",
+      "幽默"
+    ],
+    "devices": [
+      "phone",
+      "computer"
+    ],
+    "confirmedByAuthor": false
+  }
+}
