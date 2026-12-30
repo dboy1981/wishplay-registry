@@ -1,0 +1,55 @@
+{
+  "schema": 1,
+  "id": "codyebberson/js13k-minipunk",
+  "status": "indexed",
+  "repo": {
+    "url": "https://github.com/codyebberson/js13k-minipunk",
+    "repositoryId": 294602374,
+    "license": "MIT",
+    "forkOf": null
+  },
+  "release": {
+    "tag": null,
+    "commit": "6b486f8e3aea8343c5cbbbed90a1fdc033290f00",
+    "immutable": false,
+    "asset": null,
+    "bytes": null,
+    "sha256": null,
+    "entry": "index.html"
+  },
+  "measured": {
+    "checkedAt": "2026-12-30",
+    "engine": null,
+    "render": "webgl",
+    "input": [
+      "keyboard",
+      "mouse",
+      "touch"
+    ],
+    "audio": true,
+    "saves": false,
+    "unpackedBytes": 300078,
+    "firstFrameMs": 1030,
+    "externalRequests": [],
+    "errors": 0
+  },
+  "authored": {
+    "title": {
+      "zh": "迷你朋克",
+      "en": "Minipunk"
+    },
+    "summary": {
+      "zh": "霓虹城市里的 3D 动作短篇，挥着光剑一路打到邪恶公司的头目。WASD 移动，左键攻击，右键瞄准，空格跳，适合电脑。",
+      "en": "A short 3D action game in a neon city. Cut your way to the boss of the evil 404 Megacorp. WASD to move, left click to attack, right click to zoom, Space to jump."
+    },
+    "tags": [
+      "3D",
+      "动作",
+      "赛博朋克"
+    ],
+    "devices": [
+      "computer"
+    ],
+    "confirmedByAuthor": false
+  }
+}
