@@ -1,0 +1,54 @@
+{
+  "schema": 1,
+  "id": "herebefrogs/submersible-warship-2063",
+  "status": "indexed",
+  "repo": {
+    "url": "https://github.com/herebefrogs/submersible-warship-2063",
+    "repositoryId": 145483403,
+    "license": "MIT",
+    "forkOf": null
+  },
+  "release": {
+    "tag": null,
+    "branch": "gh-pages",
+    "commit": "00a4e25cddc438c4628c0fb83917d1f1aef8dfdc",
+    "immutable": false,
+    "asset": null,
+    "bytes": null,
+    "sha256": null,
+    "entry": "index.html"
+  },
+  "measured": {
+    "checkedAt": "2026-12-30",
+    "engine": null,
+    "render": "canvas",
+    "input": [
+      "keyboard"
+    ],
+    "audio": false,
+    "saves": false,
+    "unpackedBytes": 25730,
+    "firstFrameMs": 813,
+    "externalRequests": [],
+    "errors": 0
+  },
+  "authored": {
+    "title": {
+      "zh": "潜艇战 2063",
+      "en": "Submersible Warship 2063"
+    },
+    "summary": {
+      "zh": "声呐屏幕上的潜艇战：打开声呐能看见敌人，也会暴露自己；关掉就能躲开鱼雷。方向键移动，空格发射鱼雷，F 开关声呐。",
+      "en": "Submarine combat on a sonar screen. Sonar shows the enemy but gives you away; switch it off to slip past torpedoes. Arrows to move, Space to fire, F for sonar."
+    },
+    "tags": [
+      "潜艇",
+      "策略",
+      "射击"
+    ],
+    "devices": [
+      "computer"
+    ],
+    "confirmedByAuthor": false
+  }
+}
