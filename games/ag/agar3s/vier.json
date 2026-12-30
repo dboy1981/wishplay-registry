@@ -1,0 +1,59 @@
+{
+  "schema": 1,
+  "id": "agar3s/vier",
+  "status": "indexed",
+  "repo": {
+    "url": "https://github.com/agar3s/vier",
+    "repositoryId": 22994610,
+    "license": "MIT",
+    "forkOf": null
+  },
+  "release": {
+    "tag": null,
+    "branch": "gh-pages",
+    "commit": "e37bc0d7f1661e5a5fdc07bb8dcc8fd373cf345f",
+    "immutable": false,
+    "asset": null,
+    "bytes": null,
+    "sha256": null,
+    "entry": "index.html"
+  },
+  "web": {
+    "url": "https://agar3s.github.io/vier/",
+    "entrySha256": "861e3472b0f1ffd17e464751d94a852e2a3552b64727e582400d26c63287a703",
+    "sameAsRelease": true
+  },
+  "measured": {
+    "checkedAt": "2026-12-30",
+    "engine": null,
+    "render": "webgl",
+    "input": [
+      "keyboard"
+    ],
+    "audio": false,
+    "saves": false,
+    "unpackedBytes": 127437,
+    "firstFrameMs": 427,
+    "externalRequests": [],
+    "errors": 0
+  },
+  "authored": {
+    "title": {
+      "zh": "四元素法师",
+      "en": "Vier: Wizard Wars"
+    },
+    "summary": {
+      "zh": "老式像素风横版射击，切换元素克制敌人，6 关加多个头目。方向键移动，S 攻击，A 和 D 换元素，空格跳，只能用键盘玩。",
+      "en": "A retro side-scroller about elemental wizards. Six levels and seven bosses. Arrows to move, S to shoot, A and D to change element, Space to jump. Keyboard only."
+    },
+    "tags": [
+      "动作",
+      "射击",
+      "像素"
+    ],
+    "devices": [
+      "computer"
+    ],
+    "confirmedByAuthor": false
+  }
+}
