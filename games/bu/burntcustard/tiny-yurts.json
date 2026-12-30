@@ -1,0 +1,57 @@
+{
+  "schema": 1,
+  "id": "burntcustard/tiny-yurts",
+  "status": "indexed",
+  "repo": {
+    "url": "https://github.com/burntcustard/tiny-yurts",
+    "repositoryId": 678991242,
+    "license": "MIT",
+    "forkOf": null
+  },
+  "release": {
+    "tag": null,
+    "branch": "gh-pages",
+    "commit": "a9f176cc3c67ed1472cf60a1078e71645d4dc217",
+    "immutable": false,
+    "asset": null,
+    "bytes": null,
+    "sha256": null,
+    "entry": "index.html"
+  },
+  "measured": {
+    "checkedAt": "2026-12-30",
+    "engine": null,
+    "render": "dom",
+    "input": [
+      "keyboard",
+      "mouse",
+      "touch"
+    ],
+    "audio": false,
+    "saves": true,
+    "unpackedBytes": 30900,
+    "firstFrameMs": 784,
+    "externalRequests": [],
+    "errors": 0
+  },
+  "authored": {
+    "title": {
+      "zh": "小小蒙古包",
+      "en": "Tiny Yurts"
+    },
+    "summary": {
+      "zh": "在草原上拖动画路，把蒙古包和牧场连起来，让牧民及时照看牲口。路的数量有限，要省着用。电脑和手机都能玩。",
+      "en": "Drag to draw paths between yurts and farms so the settlers can look after the animals. Paths are limited, so plan ahead. Works with mouse and touch."
+    },
+    "tags": [
+      "策略",
+      "模拟",
+      "休闲"
+    ],
+    "devices": [
+      "phone",
+      "computer"
+    ],
+    "confirmedByAuthor": false
+  }
+}
