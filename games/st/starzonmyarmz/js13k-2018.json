@@ -1,0 +1,60 @@
+{
+  "schema": 1,
+  "id": "starzonmyarmz/js13k-2018",
+  "status": "indexed",
+  "repo": {
+    "url": "https://github.com/starzonmyarmz/js13k-2018",
+    "repositoryId": 144611886,
+    "license": "MIT",
+    "forkOf": null
+  },
+  "release": {
+    "tag": null,
+    "commit": "cb1e2e4615af6195aeb0dade06c08738511dd3b6",
+    "immutable": false,
+    "asset": null,
+    "bytes": null,
+    "sha256": null,
+    "entry": "index.html"
+  },
+  "web": {
+    "url": "https://starzonmyarmz.github.io/js13k-2018/",
+    "entrySha256": "d8d969d35cfa7575073aaebbbc351805dd5286e80f06c0a5cf04f6648a3540f1",
+    "sameAsRelease": true
+  },
+  "measured": {
+    "checkedAt": "2026-12-30",
+    "engine": null,
+    "render": "dom",
+    "input": [
+      "keyboard",
+      "mouse",
+      "touch"
+    ],
+    "audio": true,
+    "saves": false,
+    "unpackedBytes": 2099116,
+    "firstFrameMs": 36,
+    "externalRequests": [],
+    "errors": 0
+  },
+  "authored": {
+    "title": {
+      "zh": "开与关",
+      "en": "ONOFF"
+    },
+    "summary": {
+      "zh": "黑白两层世界来回切换的平台跳跃，25 关，躲尖刺、跳深坑。方向键移动和跳跃，空格切换，只能用键盘玩。",
+      "en": "A platformer about toggling between two layers. 25 levels of spikes and pits. Arrow keys to move and jump, Space to switch. Keyboard only."
+    },
+    "tags": [
+      "平台",
+      "跳跃",
+      "解谜"
+    ],
+    "devices": [
+      "computer"
+    ],
+    "confirmedByAuthor": false
+  }
+}
