@@ -1,0 +1,57 @@
+{
+  "schema": 1,
+  "id": "LastLeaf/tricolors",
+  "status": "indexed",
+  "repo": {
+    "url": "https://github.com/LastLeaf/tricolors",
+    "repositoryId": 111996799,
+    "license": "MIT",
+    "forkOf": null
+  },
+  "release": {
+    "tag": null,
+    "branch": "gh-pages",
+    "commit": "0d128cd918f2146fc5e3e7d24163550bd463ff80",
+    "immutable": false,
+    "asset": null,
+    "bytes": null,
+    "sha256": null,
+    "entry": "index.html"
+  },
+  "measured": {
+    "checkedAt": "2026-12-30",
+    "engine": null,
+    "render": "webgl",
+    "input": [
+      "mouse",
+      "touch"
+    ],
+    "audio": false,
+    "saves": false,
+    "unpackedBytes": 308034,
+    "firstFrameMs": 318,
+    "externalRequests": [],
+    "errors": 0
+  },
+  "authored": {
+    "title": {
+      "zh": "三原色",
+      "en": "Tricolors"
+    },
+    "summary": {
+      "zh": "5×5 的点灯解谜：点一格会改变它和四周的颜色，红绿蓝还会混色，把所有色块清空就过关。关卡越来越难，电脑和手机都能玩。",
+      "en": "A Lights Out style puzzle on a 5×5 board where red, green and blue mix. Tap to flip a block and its neighbours until the board is clear. Mouse or touch."
+    },
+    "tags": [
+      "解谜",
+      "益智",
+      "极简"
+    ],
+    "devices": [
+      "phone",
+      "computer"
+    ],
+    "assetsLicense": "CC-BY-SA-4.0",
+    "confirmedByAuthor": false
+  }
+}
