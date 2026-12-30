@@ -1,0 +1,61 @@
+{
+  "schema": 1,
+  "id": "SalvatorePreviti/js13k-2022",
+  "status": "indexed",
+  "repo": {
+    "url": "https://github.com/SalvatorePreviti/js13k-2022",
+    "repositoryId": 499553490,
+    "license": "MIT",
+    "forkOf": null
+  },
+  "release": {
+    "tag": "2.0.0",
+    "commit": "96ff2f28196e143bcc5e70be8b58135719d51472",
+    "immutable": false,
+    "asset": "dante-v2.zip",
+    "bytes": 13308,
+    "sha256": "f3c9a17f86692e1b62ad29217a141725a8d4bed2406d20b2f28888696be911ad",
+    "entry": "index.html"
+  },
+  "web": {
+    "url": "https://salvatorepreviti.github.io/js13k-2022/",
+    "entrySha256": "55d22cca69e14ae4328ca661b91e43403468cc9ebd696548a963f0f7ceb0caf3",
+    "sameAsRelease": false
+  },
+  "measured": {
+    "checkedAt": "2026-12-30",
+    "engine": null,
+    "render": "webgl",
+    "input": [
+      "keyboard",
+      "mouse",
+      "touch"
+    ],
+    "audio": false,
+    "saves": false,
+    "unpackedBytes": 17612,
+    "firstFrameMs": 1916,
+    "externalRequests": [],
+    "errors": 0
+  },
+  "authored": {
+    "title": {
+      "zh": "但丁",
+      "en": "Dante"
+    },
+    "summary": {
+      "zh": "小恶魔乘着小船在岩浆海上找回 13 个灵魂，拉拉杆、过机关。电脑用 WASD 移动、E 拉杆，手机左边拖动走路、右边拖动转视角。",
+      "en": "A little devil crosses a sea of lava to gather 13 souls, pulling levers along the way. WASD and E on a computer, or drag to move and look on a phone."
+    },
+    "tags": [
+      "3D",
+      "解谜",
+      "冒险"
+    ],
+    "devices": [
+      "phone",
+      "computer"
+    ],
+    "confirmedByAuthor": false
+  }
+}
