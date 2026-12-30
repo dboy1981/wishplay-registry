@@ -10,7 +10,7 @@
   },
   "release": {
     "tag": null,
-    "commit": "ace85e51c83f55d620b5895b26d21e13bdb3b5c5",
+    "commit": "52d5c8f1950724dd98c84102245650eac0104560",
     "immutable": false,
     "asset": null,
     "bytes": null,
@@ -33,8 +33,8 @@
     ],
     "audio": false,
     "saves": true,
-    "unpackedBytes": 2330222,
-    "firstFrameMs": 68,
+    "unpackedBytes": 2331913,
+    "firstFrameMs": 76,
     "externalRequests": [],
     "errors": 0
   },
