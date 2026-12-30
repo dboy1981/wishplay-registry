@@ -1,0 +1,53 @@
+{
+  "schema": 1,
+  "id": "mvasilkov/escape-js13k",
+  "status": "indexed",
+  "repo": {
+    "url": "https://github.com/mvasilkov/escape-js13k",
+    "repositoryId": 23517557,
+    "license": "MIT",
+    "forkOf": null
+  },
+  "release": {
+    "tag": null,
+    "commit": "61bcf92b56250cf0a3d37017316522f427dff1fc",
+    "immutable": false,
+    "asset": null,
+    "bytes": null,
+    "sha256": null,
+    "entry": "index.html"
+  },
+  "measured": {
+    "checkedAt": "2026-12-30",
+    "engine": null,
+    "render": "dom",
+    "input": [
+      "keyboard"
+    ],
+    "audio": false,
+    "saves": false,
+    "unpackedBytes": 45015,
+    "firstFrameMs": 40,
+    "externalRequests": [],
+    "errors": 0
+  },
+  "authored": {
+    "title": {
+      "zh": "逃出深坑",
+      "en": "Escape"
+    },
+    "summary": {
+      "zh": "回合制走格子：你走一步，红色守卫也走一步。避开它们走到另一头，从第 9 层一路往上逃，被抓就掉回下一层。用方向键或 WASD。",
+      "en": "A turn-based grid escape. Every step you take, the red guards take one too. Reach the far side to climb out of the pit; get caught and you fall back. Arrows or WASD."
+    },
+    "tags": [
+      "解谜",
+      "回合制",
+      "极简"
+    ],
+    "devices": [
+      "computer"
+    ],
+    "confirmedByAuthor": false
+  }
+}
