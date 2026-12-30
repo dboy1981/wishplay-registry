@@ -30,7 +30,7 @@ jobs:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           repository: dboy1981/Wishplay
-          ref: 1a85e41976e072c25175904d50d3667e4fecfcd6
+          ref: 24aa26702281c6eba1369ad8e7061d05bcf12734
           persist-credentials: false
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
@@ -85,7 +85,7 @@ jobs:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           repository: dboy1981/Wishplay
-          ref: 1a85e41976e072c25175904d50d3667e4fecfcd6
+          ref: 24aa26702281c6eba1369ad8e7061d05bcf12734
           persist-credentials: false
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
@@ -107,7 +107,7 @@ jobs:
         run: |
           echo "::stop-commands::$(uuidgen)"
           npm run -s site -- pages registry --url https://dboy1981.github.io/wishplay-registry/
-      - uses: actions/upload-pages-artifact@fc324d3547104276b827a68afc52ff2a11cc49c9 # v5.0.0
+      - uses: actions/upload-pages-artifact@184611a949513b20f61dfa428290541c8711cfdf # v5.0.1
         with:
           path: dist/site/
 
