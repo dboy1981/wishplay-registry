@@ -1,0 +1,54 @@
+{
+  "schema": 1,
+  "id": "MattiaFortunati/packabunchas",
+  "status": "indexed",
+  "repo": {
+    "url": "https://github.com/MattiaFortunati/packabunchas",
+    "repositoryId": 405589966,
+    "license": "MIT",
+    "forkOf": null
+  },
+  "release": {
+    "tag": null,
+    "commit": "fc4e6331fa4b8c17cc341094e9027bccd02f463f",
+    "immutable": false,
+    "asset": null,
+    "bytes": null,
+    "sha256": null,
+    "entry": "index.html"
+  },
+  "measured": {
+    "checkedAt": "2026-12-30",
+    "engine": null,
+    "render": "canvas",
+    "input": [
+      "mouse",
+      "touch"
+    ],
+    "audio": true,
+    "saves": true,
+    "unpackedBytes": 105707,
+    "firstFrameMs": 288,
+    "externalRequests": [],
+    "errors": 0
+  },
+  "authored": {
+    "title": {
+      "zh": "打包小队",
+      "en": "Packabunchas"
+    },
+    "summary": {
+      "zh": "把形状各异的小生物拼进飞船，刚好填满就能起飞。拖动摆放，双击旋转，不限时，有五种模式。目前在电脑上确认能玩。",
+      "en": "Pack oddly shaped creatures into a spaceship until every cell is filled. Drag to place, double-click to rotate. Five modes and no time pressure."
+    },
+    "tags": [
+      "益智",
+      "拼图",
+      "放松"
+    ],
+    "devices": [
+      "computer"
+    ],
+    "confirmedByAuthor": false
+  }
+}
