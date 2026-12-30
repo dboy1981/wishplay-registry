@@ -1,0 +1,59 @@
+{
+  "schema": 1,
+  "id": "Platane/jurassic-nursery",
+  "status": "indexed",
+  "repo": {
+    "url": "https://github.com/Platane/jurassic-nursery",
+    "repositoryId": 685198056,
+    "license": "MIT",
+    "forkOf": null
+  },
+  "release": {
+    "tag": "submit",
+    "commit": "d5bbcabf9937b141c3873b9cdbc7501f2a4b5cd2",
+    "immutable": false,
+    "asset": "bundle.zip",
+    "bytes": 13289,
+    "sha256": "15a8d47e63c60ae6510542ee82715769a88dc77ec1bee731e07b62a0f810fa03",
+    "entry": "index.html"
+  },
+  "web": {
+    "url": "https://platane.github.io/jurassic-nursery/",
+    "entrySha256": "11d16de8148527412265c7f945c5a413daefd4696351a6a034869da7f92fc840",
+    "sameAsRelease": false
+  },
+  "measured": {
+    "checkedAt": "2026-12-30",
+    "engine": null,
+    "render": "webgl",
+    "input": [
+      "mouse",
+      "touch"
+    ],
+    "audio": false,
+    "saves": true,
+    "unpackedBytes": 19060,
+    "firstFrameMs": 675,
+    "externalRequests": [],
+    "errors": 0
+  },
+  "authored": {
+    "title": {
+      "zh": "侏罗纪托儿所",
+      "en": "Jurassic Nursery"
+    },
+    "summary": {
+      "zh": "照顾一群小三角龙：把水果拖进围栏喂它们，喂得好会生小宝宝，看看能不能养出金色的。没有时间压力，用鼠标玩。",
+      "en": "Look after adorable triceratops. Drag fruit into the pen to feed them; happy ones may have babies. Can you breed a golden one? Played with the mouse."
+    },
+    "tags": [
+      "养成",
+      "恐龙",
+      "放松"
+    ],
+    "devices": [
+      "computer"
+    ],
+    "confirmedByAuthor": false
+  }
+}
