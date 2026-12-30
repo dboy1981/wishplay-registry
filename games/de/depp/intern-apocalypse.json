@@ -1,0 +1,55 @@
+{
+  "schema": 1,
+  "id": "depp/intern-apocalypse",
+  "status": "indexed",
+  "repo": {
+    "url": "https://github.com/depp/intern-apocalypse",
+    "repositoryId": 202208327,
+    "license": "MIT",
+    "forkOf": null
+  },
+  "release": {
+    "tag": "v1.0",
+    "commit": "9a34e37fd7e21a9e153d7fd79387148d67d86329",
+    "immutable": false,
+    "asset": "InternApocalypse_JS13K.zip",
+    "bytes": 13309,
+    "sha256": "dbf2b5f65fd589c1e13b76502306bb72afd963742cf0cfdd4940c993a5633a32",
+    "entry": "index.html"
+  },
+  "measured": {
+    "checkedAt": "2026-12-30",
+    "engine": null,
+    "render": "webgl",
+    "input": [
+      "keyboard",
+      "mouse",
+      "touch"
+    ],
+    "audio": false,
+    "saves": false,
+    "unpackedBytes": 30419,
+    "firstFrameMs": 451,
+    "externalRequests": [],
+    "errors": 0
+  },
+  "authored": {
+    "title": {
+      "zh": "我只是个实习生",
+      "en": "I’m Just an Intern!"
+    },
+    "summary": {
+      "zh": "勇者们去打魔王，你负责跑回镇上取药水的 3D 小冒险。WASD 或方向键移动，空格攻击和对话。开场要等十几秒生成音乐。",
+      "en": "The heroes fight the Demon Overlord; you fetch the potions. A tiny 3D adventure. WASD or arrows to move, Space to attack or talk. Loading takes a little while."
+    },
+    "tags": [
+      "冒险",
+      "动作",
+      "3D"
+    ],
+    "devices": [
+      "computer"
+    ],
+    "confirmedByAuthor": false
+  }
+}
