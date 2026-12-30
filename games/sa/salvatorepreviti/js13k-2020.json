@@ -1,0 +1,61 @@
+{
+  "schema": 1,
+  "id": "SalvatorePreviti/js13k-2020",
+  "status": "indexed",
+  "repo": {
+    "url": "https://github.com/SalvatorePreviti/js13k-2020",
+    "repositoryId": 287256092,
+    "license": "MIT",
+    "forkOf": null
+  },
+  "release": {
+    "tag": null,
+    "branch": "gh-pages",
+    "commit": "d143919a0031374e172aeff2e8f3cf2066833921",
+    "immutable": false,
+    "asset": null,
+    "bytes": null,
+    "sha256": null,
+    "entry": "index.html"
+  },
+  "web": {
+    "url": "https://salvatorepreviti.github.io/js13k-2020/",
+    "entrySha256": "3ef8e46fa620e8772f5806ef2a3b34ba9ee80eb96b77c3e795d409fabc7d9ecb",
+    "sameAsRelease": true
+  },
+  "measured": {
+    "checkedAt": "2026-12-30",
+    "engine": null,
+    "render": "webgl",
+    "input": [
+      "keyboard",
+      "mouse",
+      "touch"
+    ],
+    "audio": false,
+    "saves": true,
+    "unpackedBytes": 587280,
+    "firstFrameMs": 780,
+    "externalRequests": [],
+    "errors": 0
+  },
+  "authored": {
+    "title": {
+      "zh": "消失的岛",
+      "en": "Island Not Found"
+    },
+    "summary": {
+      "zh": "第一人称 3D 解谜，从牢房出发探索一座岛。WASD 移动，鼠标转视角，E 或空格互动。需要键盘鼠标和较好的显卡。",
+      "en": "A first-person 3D puzzle adventure. Start in a cell and explore the island. WASD to move, mouse to look, E or Space to interact. Needs a decent GPU."
+    },
+    "tags": [
+      "3D",
+      "解谜",
+      "探索"
+    ],
+    "devices": [
+      "computer"
+    ],
+    "confirmedByAuthor": false
+  }
+}
