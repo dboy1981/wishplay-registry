@@ -10,7 +10,7 @@
   },
   "release": {
     "tag": null,
-    "commit": "beeff422f61f226c3015c3bcb54882758dd2580c",
+    "commit": "ace85e51c83f55d620b5895b26d21e13bdb3b5c5",
     "immutable": false,
     "asset": null,
     "bytes": null,
@@ -19,11 +19,11 @@
   },
   "web": {
     "url": "https://hannahro15.github.io/Musical-Match-Saga/",
-    "entrySha256": "7bad99225e10a37f745e0f15d34ce216538e1eb7cbb51a6abc091088a10d558c",
+    "entrySha256": "24ddbd504bc59e366cc4614102092d8fe38576efa1d9d2b850166c7d9ef41df4",
     "sameAsRelease": true
   },
   "measured": {
-    "checkedAt": "2026-12-24",
+    "checkedAt": "2026-12-30",
     "engine": null,
     "render": "dom",
     "input": [
@@ -33,8 +33,8 @@
     ],
     "audio": false,
     "saves": true,
-    "unpackedBytes": 2022372,
-    "firstFrameMs": 88,
+    "unpackedBytes": 2330222,
+    "firstFrameMs": 68,
     "externalRequests": [],
     "errors": 0
   },
