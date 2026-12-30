@@ -1,0 +1,60 @@
+{
+  "schema": 1,
+  "id": "bencoder/js13k-2019",
+  "status": "indexed",
+  "repo": {
+    "url": "https://github.com/bencoder/js13k-2019",
+    "repositoryId": 204781206,
+    "license": "MIT",
+    "forkOf": null
+  },
+  "release": {
+    "tag": null,
+    "branch": "gh-pages",
+    "commit": "ebf73c9796efb48e171c07149ec61a12d466f8c2",
+    "immutable": false,
+    "asset": null,
+    "bytes": null,
+    "sha256": null,
+    "entry": "index.html"
+  },
+  "web": {
+    "url": "https://bencoder.github.io/js13k-2019/",
+    "entrySha256": "81b1a980cabd2aeb1ff59ee0a55d1bea0f820c2b6d9c0e2824770c2d87f3b58c",
+    "sameAsRelease": false
+  },
+  "measured": {
+    "checkedAt": "2026-12-30",
+    "engine": null,
+    "render": "webgl",
+    "input": [
+      "keyboard",
+      "touch"
+    ],
+    "audio": false,
+    "saves": false,
+    "unpackedBytes": 35003,
+    "firstFrameMs": 381,
+    "externalRequests": [],
+    "errors": 0
+  },
+  "authored": {
+    "title": {
+      "zh": "病毒 xx142-b2",
+      "en": "xx142-b2.exe"
+    },
+    "summary": {
+      "zh": "你是潜入外星网络的病毒，每次只能活 13 秒。上一次的行动会重演，和过去的自己配合开门破关。WASD 或方向键移动，退格键重来。",
+      "en": "You are a virus with 13 seconds to live. Your earlier attempts replay beside you, so work with your past selves to break in. WASD or arrows, Backspace to restart."
+    },
+    "tags": [
+      "解谜",
+      "3D",
+      "时间循环"
+    ],
+    "devices": [
+      "computer"
+    ],
+    "confirmedByAuthor": false
+  }
+}
