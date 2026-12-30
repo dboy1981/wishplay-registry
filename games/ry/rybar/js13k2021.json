@@ -1,0 +1,55 @@
+{
+  "schema": 1,
+  "id": "Rybar/JS13k2021",
+  "status": "indexed",
+  "repo": {
+    "url": "https://github.com/Rybar/JS13k2021",
+    "repositoryId": 396557624,
+    "license": "MIT",
+    "forkOf": null
+  },
+  "release": {
+    "tag": null,
+    "commit": "5fe724259797370818f6822befe85b06d0ba731c",
+    "immutable": false,
+    "asset": null,
+    "bytes": null,
+    "sha256": null,
+    "entry": "docs/index.html"
+  },
+  "measured": {
+    "checkedAt": "2026-12-30",
+    "engine": null,
+    "render": "canvas",
+    "input": [
+      "keyboard",
+      "mouse",
+      "touch"
+    ],
+    "audio": true,
+    "saves": false,
+    "unpackedBytes": 1674012,
+    "firstFrameMs": 751,
+    "externalRequests": [],
+    "errors": 0
+  },
+  "authored": {
+    "title": {
+      "zh": "太空花园",
+      "en": "Space Garden"
+    },
+    "summary": {
+      "zh": "背着喷气包在星球之间飞，落到荒凉的星球上走一走，让它重新长出植物。留意燃料。左右方向键转向，上键喷气，M 看地图。",
+      "en": "Jet between barren planets and walk around them to bring plants back to life. Watch your fuel. Left and right to turn, Up to thrust, M for the map."
+    },
+    "tags": [
+      "探索",
+      "太空",
+      "像素"
+    ],
+    "devices": [
+      "computer"
+    ],
+    "confirmedByAuthor": false
+  }
+}
