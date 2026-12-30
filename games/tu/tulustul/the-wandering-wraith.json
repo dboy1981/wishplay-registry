@@ -1,0 +1,61 @@
+{
+  "schema": 1,
+  "id": "tulustul/The-Wandering-Wraith",
+  "status": "indexed",
+  "repo": {
+    "url": "https://github.com/tulustul/The-Wandering-Wraith",
+    "repositoryId": 202397955,
+    "license": "MIT",
+    "forkOf": null
+  },
+  "release": {
+    "tag": null,
+    "branch": "gh-pages",
+    "commit": "7d177ec66226bed5f653c19641f105a8e5bfbede",
+    "immutable": false,
+    "asset": null,
+    "bytes": null,
+    "sha256": null,
+    "entry": "index.html"
+  },
+  "web": {
+    "url": "https://tulustul.github.io/The-Wandering-Wraith/",
+    "entrySha256": "0dc8da8cab94d79af4921185b8f9ed2b4104baf941181761bfa22019aca40969",
+    "sameAsRelease": true
+  },
+  "measured": {
+    "checkedAt": "2026-12-30",
+    "engine": null,
+    "render": "canvas",
+    "input": [
+      "keyboard",
+      "mouse",
+      "touch"
+    ],
+    "audio": true,
+    "saves": true,
+    "unpackedBytes": 48079,
+    "firstFrameMs": 420,
+    "externalRequests": [],
+    "errors": 0
+  },
+  "authored": {
+    "title": {
+      "zh": "游魂",
+      "en": "The Wandering Wraith"
+    },
+    "summary": {
+      "zh": "月夜剪影风格的平台跳跃，操控一只发光的小幽灵回到坟墓。左右方向键移动，空格跳，气氛偏阴森，适合电脑。",
+      "en": "A moonlit silhouette platformer about a glowing wraith going back to its grave. Left and right arrows to move, Space to jump. Spooky mood."
+    },
+    "tags": [
+      "平台",
+      "跳跃",
+      "剪影"
+    ],
+    "devices": [
+      "computer"
+    ],
+    "confirmedByAuthor": false
+  }
+}
