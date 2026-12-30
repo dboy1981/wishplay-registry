@@ -1,0 +1,59 @@
+{
+  "schema": 1,
+  "id": "arikwex/infernal-sigil",
+  "status": "indexed",
+  "repo": {
+    "url": "https://github.com/arikwex/infernal-sigil",
+    "repositoryId": 526427090,
+    "license": "MIT",
+    "forkOf": null
+  },
+  "release": {
+    "tag": null,
+    "commit": "c028aec636165c955f7d22aa77ed80ba67b0fca7",
+    "immutable": false,
+    "asset": null,
+    "bytes": null,
+    "sha256": null,
+    "entry": "index.html"
+  },
+  "web": {
+    "url": "https://arikwex.github.io/infernal-sigil/",
+    "entrySha256": "2b9c4b2563df9c9d5ce346484a7621d48d2e3d2e530ca6d28202065178f96183",
+    "sameAsRelease": true
+  },
+  "measured": {
+    "checkedAt": "2026-12-30",
+    "engine": null,
+    "render": "canvas",
+    "input": [
+      "keyboard",
+      "gamepad"
+    ],
+    "audio": false,
+    "saves": false,
+    "unpackedBytes": 490808,
+    "firstFrameMs": 301,
+    "externalRequests": [],
+    "errors": 0
+  },
+  "authored": {
+    "title": {
+      "zh": "炼狱王座",
+      "en": "Infernal Throne"
+    },
+    "summary": {
+      "zh": "小恶魔被赶下王座，在地下世界探索、开宝箱、找回能力的迷你银河城。方向键移动，Z 跳，X 攻击，M 看地图，适合电脑。",
+      "en": "A mini Metroidvania. Explore the Underworld and win back your powers and your throne. Arrows to move, Z to jump, X to attack, M for the map."
+    },
+    "tags": [
+      "银河城",
+      "动作",
+      "平台"
+    ],
+    "devices": [
+      "computer"
+    ],
+    "confirmedByAuthor": false
+  }
+}
