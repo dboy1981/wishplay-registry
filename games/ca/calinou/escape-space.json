@@ -1,0 +1,65 @@
+{
+  "schema": 1,
+  "id": "Calinou/escape-space",
+  "status": "indexed",
+  "repo": {
+    "url": "https://github.com/Calinou/escape-space",
+    "repositoryId": 155792755,
+    "license": "MIT",
+    "forkOf": null
+  },
+  "release": {
+    "tag": null,
+    "branch": "gh-pages",
+    "commit": "660cf887068774632043532bb2c98971a98b3b72",
+    "immutable": false,
+    "asset": null,
+    "bytes": null,
+    "sha256": null,
+    "entry": "index.html"
+  },
+  "web": {
+    "url": "https://calinou.github.io/escape-space/",
+    "entrySha256": "58a8dafe3b52b827b9a586c8d596e99fe853608d7b4631ec4e0bae630f1926b6",
+    "sameAsRelease": true
+  },
+  "measured": {
+    "checkedAt": "2026-12-30",
+    "engine": {
+      "name": "godot",
+      "version": "3.4.2"
+    },
+    "render": "webgl",
+    "input": [
+      "keyboard",
+      "mouse",
+      "touch",
+      "gamepad"
+    ],
+    "audio": true,
+    "saves": true,
+    "unpackedBytes": 31908032,
+    "firstFrameMs": 851,
+    "externalRequests": [],
+    "errors": 0
+  },
+  "authored": {
+    "title": {
+      "zh": "逃离空间站",
+      "en": "Escape Space"
+    },
+    "summary": {
+      "zh": "把乒乓、打砖块和弹珠台揉在一起的俯视角闯关：把彗星推进球门、打碎砖块，赶在时间用完前离开空间站。用方向键移动，适合电脑。",
+      "en": "A top-down mix of Pong, Breakout and pinball. Push comets into goals, smash every brick and leave the station before time runs out. Arrow keys to move."
+    },
+    "tags": [
+      "动作",
+      "打砖块",
+      "太空"
+    ],
+    "devices": [
+      "computer"
+    ],
+    "confirmedByAuthor": false
+  }
+}
