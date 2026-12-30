@@ -1,0 +1,54 @@
+{
+  "schema": 1,
+  "id": "jackrugile/radius-raid-js13k",
+  "status": "indexed",
+  "repo": {
+    "url": "https://github.com/jackrugile/radius-raid-js13k",
+    "repositoryId": 12802491,
+    "license": "MIT",
+    "forkOf": null
+  },
+  "release": {
+    "tag": null,
+    "commit": "361ab5166570cfc8a29a4fc15c9afba566117b66",
+    "immutable": false,
+    "asset": null,
+    "bytes": null,
+    "sha256": null,
+    "entry": "index.html"
+  },
+  "measured": {
+    "checkedAt": "2026-12-30",
+    "engine": null,
+    "render": "canvas",
+    "input": [
+      "keyboard",
+      "mouse"
+    ],
+    "audio": false,
+    "saves": true,
+    "unpackedBytes": 168838,
+    "firstFrameMs": 561,
+    "externalRequests": [],
+    "errors": 0
+  },
+  "authored": {
+    "title": {
+      "zh": "半径突袭",
+      "en": "Radius Raid"
+    },
+    "summary": {
+      "zh": "俯视角太空射击，敌人从四面八方涌来，边躲边打，捡强化道具撑下去。WASD 或方向键移动，鼠标瞄准射击，F 自动开火。",
+      "en": "A top-down space shooter with 13 enemy types and 5 powerups. Move with WASD or arrows, aim and fire with the mouse, F for autofire."
+    },
+    "tags": [
+      "射击",
+      "太空",
+      "动作"
+    ],
+    "devices": [
+      "computer"
+    ],
+    "confirmedByAuthor": false
+  }
+}
