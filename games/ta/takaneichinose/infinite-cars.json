@@ -1,0 +1,59 @@
+{
+  "schema": 1,
+  "id": "takaneichinose/infinite-cars",
+  "status": "indexed",
+  "repo": {
+    "url": "https://github.com/takaneichinose/infinite-cars",
+    "repositoryId": 430107262,
+    "license": "GPL-3.0",
+    "forkOf": null
+  },
+  "release": {
+    "tag": null,
+    "commit": "8b05f1d48595a1292f0dd6d0e0f55e8886347f35",
+    "immutable": false,
+    "asset": null,
+    "bytes": null,
+    "sha256": null,
+    "entry": "index.html"
+  },
+  "measured": {
+    "checkedAt": "2026-12-31",
+    "engine": {
+      "name": "phaser",
+      "version": "3.55.2"
+    },
+    "render": "webgl",
+    "input": [
+      "keyboard",
+      "mouse",
+      "touch"
+    ],
+    "audio": false,
+    "saves": true,
+    "unpackedBytes": 5960483,
+    "firstFrameMs": 264,
+    "externalRequests": [],
+    "errors": 0
+  },
+  "authored": {
+    "title": {
+      "zh": "无尽车流",
+      "en": "Infinite Cars"
+    },
+    "summary": {
+      "zh": "像素风的无尽驾驶：拖动红色小车躲开车流和路障，开得越久分越高，撞上就结束。玩法简单，适合随手来一局，电脑和手机都能玩。",
+      "en": "A pixel-art endless driver. Drag the red car around traffic and roadblocks, and last as long as you can. One crash ends the run. Works with mouse and touch."
+    },
+    "tags": [
+      "驾驶",
+      "像素",
+      "街机"
+    ],
+    "devices": [
+      "phone",
+      "computer"
+    ],
+    "confirmedByAuthor": false
+  }
+}
