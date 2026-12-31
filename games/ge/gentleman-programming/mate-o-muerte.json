@@ -1,0 +1,61 @@
+{
+  "schema": 1,
+  "id": "Gentleman-Programming/mate-o-muerte",
+  "status": "indexed",
+  "repo": {
+    "url": "https://github.com/Gentleman-Programming/mate-o-muerte",
+    "repositoryId": 1506228996,
+    "license": "MIT",
+    "forkOf": null
+  },
+  "release": {
+    "tag": null,
+    "commit": "84ed8317d919d10ae1781527c31dde5584bd6067",
+    "immutable": false,
+    "asset": null,
+    "bytes": null,
+    "sha256": null,
+    "entry": "index.html"
+  },
+  "web": {
+    "url": "https://gentleman-programming.github.io/mate-o-muerte/",
+    "entrySha256": "9d4450b62eafbf44da757ba4e6240a3c6fd33afc4d619483e77122a1b23b098e",
+    "sameAsRelease": true
+  },
+  "measured": {
+    "checkedAt": "2026-12-31",
+    "engine": null,
+    "render": "canvas",
+    "input": [
+      "keyboard",
+      "mouse",
+      "touch"
+    ],
+    "audio": true,
+    "saves": true,
+    "unpackedBytes": 19908412,
+    "firstFrameMs": 417,
+    "externalRequests": [],
+    "errors": 0
+  },
+  "authored": {
+    "title": {
+      "zh": "马黛茶或死亡",
+      "en": "Mate o Muerte"
+    },
+    "summary": {
+      "zh": "老派像素横版射击，选一位主角冲过 10 关，夺回被 AI 抢走的马黛茶。方向键移动，X 射击，Z 或空格跳；手机横着拿，有触屏按键。文字是西班牙语。",
+      "en": "A retro run-and-gun across 10 levels to win back the stolen yerba mate from a rogue AI. Arrows to move, X to shoot, Z or Space to jump. Touch buttons in landscape. In Spanish."
+    },
+    "tags": [
+      "射击",
+      "像素",
+      "动作"
+    ],
+    "devices": [
+      "phone",
+      "computer"
+    ],
+    "confirmedByAuthor": false
+  }
+}
