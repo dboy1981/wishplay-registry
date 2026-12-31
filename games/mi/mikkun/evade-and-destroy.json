@@ -1,0 +1,60 @@
+{
+  "schema": 1,
+  "id": "mikkun/evade-and-destroy",
+  "status": "indexed",
+  "repo": {
+    "url": "https://github.com/mikkun/evade-and-destroy",
+    "repositoryId": 105722904,
+    "license": "MIT",
+    "forkOf": null
+  },
+  "release": {
+    "tag": null,
+    "commit": "84fb2226daa2768dcecb342ad3958f7aef2c6214",
+    "immutable": false,
+    "asset": null,
+    "bytes": null,
+    "sha256": null,
+    "entry": "docs/index.html"
+  },
+  "web": {
+    "url": "https://mikkun.github.io/evade-and-destroy/",
+    "entrySha256": "47c90f02c8002f3664e0618bf207497bdd7246b80915214c4c1de4cc298c3427",
+    "sameAsRelease": true
+  },
+  "measured": {
+    "checkedAt": "2026-12-31",
+    "engine": null,
+    "render": "canvas",
+    "input": [
+      "mouse",
+      "touch"
+    ],
+    "audio": false,
+    "saves": true,
+    "unpackedBytes": 210005,
+    "firstFrameMs": 812,
+    "externalRequests": [],
+    "errors": 0
+  },
+  "authored": {
+    "title": {
+      "zh": "闪避与摧毁",
+      "en": "Evade and Destroy"
+    },
+    "summary": {
+      "zh": "竖版太空射击，左右躲开敌机，按住底部按钮开火。能捡到等离子炮、无敌和闪光弹，一共三条命。鼠标和触屏都能玩。",
+      "en": "A vertical space shooter. Slide left and right to dodge and use the button at the bottom to fire. Grab plasma, invincibility and flash bombs. Mouse or touch."
+    },
+    "tags": [
+      "射击",
+      "太空",
+      "街机"
+    ],
+    "devices": [
+      "phone",
+      "computer"
+    ],
+    "confirmedByAuthor": false
+  }
+}
