@@ -1,0 +1,56 @@
+{
+  "schema": 1,
+  "id": "petergpt/salmon-run",
+  "status": "indexed",
+  "repo": {
+    "url": "https://github.com/petergpt/salmon-run",
+    "repositoryId": 1502044411,
+    "license": "MIT",
+    "forkOf": null
+  },
+  "release": {
+    "tag": "v1.1.0",
+    "commit": "47a7e3463c0968861c001becc584ace90245aae0",
+    "immutable": false,
+    "asset": "salmon-run.html",
+    "bytes": 18843624,
+    "sha256": "f4e9fa1efba3e6da242757735c57fddd551cee3ad03d492354a49ef95892665e",
+    "entry": "index.html"
+  },
+  "measured": {
+    "checkedAt": "2026-12-31",
+    "engine": null,
+    "render": "webgpu",
+    "input": [
+      "keyboard",
+      "mouse",
+      "touch"
+    ],
+    "audio": false,
+    "saves": true,
+    "unpackedBytes": 18843624,
+    "firstFrameMs": 523,
+    "externalRequests": [],
+    "errors": 0
+  },
+  "authored": {
+    "title": {
+      "zh": "鲑鱼洄游",
+      "en": "Salmon Run"
+    },
+    "summary": {
+      "zh": "扮演一条鲑鱼逆流而上，躲开障碍、跃出水面。WASD 或拖动控制方向，Shift 冲刺，E 下潜，空格跃起，V 换镜头。需要支持 WebGPU 的新版浏览器。",
+      "en": "Swim upstream as a salmon, dodging obstacles and leaping out of the water. WASD or drag to steer, Shift to dash, E to dive, Space to leap. Needs a browser with WebGPU."
+    },
+    "tags": [
+      "动作",
+      "3D",
+      "自然"
+    ],
+    "devices": [
+      "phone",
+      "computer"
+    ],
+    "confirmedByAuthor": false
+  }
+}
