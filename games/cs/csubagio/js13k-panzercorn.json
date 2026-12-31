@@ -1,0 +1,55 @@
+{
+  "schema": 1,
+  "id": "csubagio/js13k-panzercorn",
+  "status": "indexed",
+  "repo": {
+    "url": "https://github.com/csubagio/js13k-panzercorn",
+    "repositoryId": 1356531786,
+    "license": "MIT",
+    "forkOf": null
+  },
+  "release": {
+    "tag": null,
+    "commit": "acb17d494b9da1de3bbf9e79716254e5c46af3ff",
+    "immutable": false,
+    "asset": null,
+    "bytes": null,
+    "sha256": null,
+    "entry": "index.html"
+  },
+  "measured": {
+    "checkedAt": "2026-12-31",
+    "engine": null,
+    "render": "webgl",
+    "input": [
+      "keyboard",
+      "mouse",
+      "touch"
+    ],
+    "audio": true,
+    "saves": false,
+    "unpackedBytes": 488001,
+    "firstFrameMs": 766,
+    "externalRequests": [],
+    "errors": 0
+  },
+  "authored": {
+    "title": {
+      "zh": "装甲独角兽",
+      "en": "Pänzercörn"
+    },
+    "summary": {
+      "zh": "骑着飞毯穿过山谷，打掉成群的独角兽怪。WASD 飞行，按住鼠标扫过敌人锁定，松开就发射。开始时要点两次。目前在电脑上确认能玩。",
+      "en": "Ride a flying carpet through a valley and blast unicorn monsters. WASD to fly, hold the mouse and sweep over enemies to lock on, release to fire. Click twice to start."
+    },
+    "tags": [
+      "射击",
+      "3D",
+      "飞行"
+    ],
+    "devices": [
+      "computer"
+    ],
+    "confirmedByAuthor": false
+  }
+}
