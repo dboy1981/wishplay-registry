@@ -1,0 +1,60 @@
+{
+  "schema": 1,
+  "id": "huan0-gg/handfeel",
+  "status": "indexed",
+  "repo": {
+    "url": "https://github.com/huan0-gg/handfeel",
+    "repositoryId": 1425357484,
+    "license": "MIT",
+    "forkOf": null
+  },
+  "release": {
+    "tag": null,
+    "commit": "52198c690b9db723f5d969a04fe6ab15fe461302",
+    "immutable": false,
+    "asset": null,
+    "bytes": null,
+    "sha256": null,
+    "entry": "index.html"
+  },
+  "web": {
+    "url": "https://huan0-gg.github.io/handfeel/",
+    "entrySha256": "1b635429dd5053b3c548147fff6b85bfefd5c18680e5859b1c2bc3e9ed046c17",
+    "sameAsRelease": true
+  },
+  "measured": {
+    "checkedAt": "2026-12-31",
+    "engine": null,
+    "render": "canvas",
+    "input": [
+      "mouse",
+      "touch"
+    ],
+    "audio": true,
+    "saves": true,
+    "unpackedBytes": 395807,
+    "firstFrameMs": 429,
+    "externalRequests": [],
+    "errors": 0
+  },
+  "authored": {
+    "title": {
+      "zh": "手感",
+      "en": "Handfeel"
+    },
+    "summary": {
+      "zh": "捏气泡纸的中文解压小玩具，手指划过去一排排爆开，还有连锁反应和不同的气泡。玩久了手感会变闷，提醒你歇一歇。电脑和手机都能玩。",
+      "en": "A bubble wrap toy for unwinding. Swipe to pop rows of bubbles and set off chain reactions. The feel dulls after a while, a nudge to take a break. In Chinese."
+    },
+    "tags": [
+      "解压",
+      "休闲",
+      "放松"
+    ],
+    "devices": [
+      "phone",
+      "computer"
+    ],
+    "confirmedByAuthor": false
+  }
+}
