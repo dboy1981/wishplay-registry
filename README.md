@@ -55,6 +55,7 @@ Then run `npm start -- entry draft.json --out ../wishplay-registry` and open a p
 
 - The repository is public, and the locked version contains an open-source license that GitHub recognizes.
 - In an offline browser, the game shows a picture within 10 seconds, has no errors or missing files, and runs from any URL path.
+  - GitHub's machines have no graphics card, so a 3D game may take up to 4 minutes there. If it needs more than 10 seconds, that one check is marked as not run. Pull requests from authors cannot pass without it. For games added by someone else, a maintainer confirms it before merging.
 - No page tells players to copy a command and run it on their computer. Scam pages work that way, so real install commands are refused too. Keep those in your README.
 - No secrets are included.
 - Every value in the entry matches GitHub and the measured result.
@@ -71,7 +72,7 @@ Entries are released under [CC0 1.0](LICENSE), so you can use them however you l
 
 - `check.yml` is read-only and rebuilds the entries. `merge.yml` can write, but never runs a game. It merges only a single entry registered by its author and leaves every other pull request to you.
 - `pages.yml` updates the website when entries change, after an automatic merge, and once a day. The step that takes covers runs games, so it is read-only. The step that can publish runs nothing else.
-- When the checks change, update `ref` in all three files to the new commit of the main Wishplay repository. `pages.yml` has it twice.
+- When the checks change, update `ref` in `check.yml`, `merge.yml`, `pages.yml` and `refresh.yml` to the new commit of the main Wishplay repository. `pages.yml` has it twice.
 - GitHub turns `pages.yml` off after 60 days without a commit. Turn it back on from the Actions page.
 - If you move the website to your own domain, change `--url` in `pages.yml` too.
 - To take a game down, set the entry's `status` to `blocked`. That address will no longer be merged automatically.
