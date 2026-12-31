@@ -1,0 +1,62 @@
+{
+  "schema": 1,
+  "id": "zzymyn/SolitaireLib",
+  "status": "indexed",
+  "repo": {
+    "url": "https://github.com/zzymyn/SolitaireLib",
+    "repositoryId": 259179228,
+    "license": "MIT",
+    "forkOf": null
+  },
+  "release": {
+    "tag": null,
+    "branch": "gh-pages",
+    "commit": "7d28397c3d5aad1b26e6bc133437733ef926c257",
+    "immutable": false,
+    "asset": null,
+    "bytes": null,
+    "sha256": null,
+    "entry": "index.html"
+  },
+  "web": {
+    "url": "https://zzymyn.github.io/SolitaireLib/",
+    "entrySha256": "2a67d65d5870db16342dc17b568ed83c997b58b0592365f4a09a62738ca7568f",
+    "sameAsRelease": false
+  },
+  "measured": {
+    "checkedAt": "2026-12-31",
+    "engine": null,
+    "render": "dom",
+    "input": [
+      "keyboard",
+      "mouse",
+      "touch"
+    ],
+    "audio": false,
+    "saves": true,
+    "unpackedBytes": 680705,
+    "firstFrameMs": 36,
+    "externalRequests": [],
+    "errors": 0
+  },
+  "authored": {
+    "title": {
+      "zh": "经典接龙",
+      "en": "SolitaireLib"
+    },
+    "summary": {
+      "zh": "干净好用的纸牌接龙，翻牌、拖牌、撤销都有。在地址末尾加 #pyramid 可以换成金字塔接龙。没有广告，电脑和手机都能玩。",
+      "en": "A clean Klondike solitaire with undo. Add #pyramid to the address to play Pyramid instead. No ads. Works with mouse and touch."
+    },
+    "tags": [
+      "纸牌",
+      "接龙",
+      "休闲"
+    ],
+    "devices": [
+      "phone",
+      "computer"
+    ],
+    "confirmedByAuthor": false
+  }
+}
