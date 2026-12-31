@@ -1,0 +1,61 @@
+{
+  "schema": 1,
+  "id": "HMarzban/fusegrid",
+  "status": "indexed",
+  "repo": {
+    "url": "https://github.com/HMarzban/fusegrid",
+    "repositoryId": 1353455038,
+    "license": "MIT",
+    "forkOf": null
+  },
+  "release": {
+    "tag": "v2.6.0",
+    "commit": "ed63fe72e15ef6c74f91d7226382f0ebeeb014b4",
+    "immutable": false,
+    "asset": null,
+    "bytes": null,
+    "sha256": null,
+    "entry": "index.html"
+  },
+  "web": {
+    "url": "https://hmarzban.github.io/fusegrid/",
+    "entrySha256": "e6e09177f0238b9c2e38c95215577286b10ef96992f1ebdd222d1a2e66d75594",
+    "sameAsRelease": false
+  },
+  "measured": {
+    "checkedAt": "2026-12-31",
+    "engine": null,
+    "render": "canvas",
+    "input": [
+      "keyboard",
+      "mouse",
+      "touch"
+    ],
+    "audio": true,
+    "saves": true,
+    "unpackedBytes": 38103988,
+    "firstFrameMs": 299,
+    "externalRequests": [],
+    "errors": 0
+  },
+  "authored": {
+    "title": {
+      "zh": "引线方格",
+      "en": "Fusegrid"
+    },
+    "summary": {
+      "zh": "在方格迷宫里放炸弹，炸开砖块、消灭敌人、捡强化，一共 8 关，还有每日关和三档难度。电脑用方向键和空格，手机有触屏按键。",
+      "en": "Drop bombs in a grid maze to clear bricks, beat enemies and collect power-ups. Eight levels, a daily level and three difficulties. Arrows and Space, or on-screen buttons."
+    },
+    "tags": [
+      "动作",
+      "迷宫",
+      "炸弹"
+    ],
+    "devices": [
+      "phone",
+      "computer"
+    ],
+    "confirmedByAuthor": false
+  }
+}
