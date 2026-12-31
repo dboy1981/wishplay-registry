@@ -1,0 +1,63 @@
+{
+  "schema": 1,
+  "id": "Milchreis/tinydefence2",
+  "status": "indexed",
+  "repo": {
+    "url": "https://github.com/Milchreis/tinydefence2",
+    "repositoryId": 125270815,
+    "license": "GPL-3.0",
+    "forkOf": null
+  },
+  "release": {
+    "tag": null,
+    "commit": "9bcdf06a58bc0143fd4c0766a5a00759893a0115",
+    "immutable": false,
+    "asset": null,
+    "bytes": null,
+    "sha256": null,
+    "entry": "index.html"
+  },
+  "web": {
+    "url": "https://milchreis.github.io/tinydefence2/",
+    "entrySha256": "db8ef066eba741e00dc7cc764e6649e4b46a92a7f15148256ff28e0ee6e25682",
+    "sameAsRelease": true
+  },
+  "measured": {
+    "checkedAt": "2026-12-31",
+    "engine": {
+      "name": "phaser",
+      "version": "2.10.1"
+    },
+    "render": "webgl",
+    "input": [
+      "keyboard",
+      "mouse",
+      "touch"
+    ],
+    "audio": false,
+    "saves": false,
+    "unpackedBytes": 1188880,
+    "firstFrameMs": 265,
+    "externalRequests": [],
+    "errors": 0
+  },
+  "authored": {
+    "title": {
+      "zh": "小小塔防 2",
+      "en": "TinyDefence 2"
+    },
+    "summary": {
+      "zh": "像素风塔防，两张地图。点空地再点锤子建炮塔，拦住沿路走来的怪物，打掉怪物赚钱继续建。目前在电脑上确认能玩。",
+      "en": "A small pixel tower defence with two maps. Click an empty tile, then the hammer, to build a cannon. Stop the creatures on the path and earn money for more towers."
+    },
+    "tags": [
+      "塔防",
+      "策略",
+      "像素"
+    ],
+    "devices": [
+      "computer"
+    ],
+    "confirmedByAuthor": false
+  }
+}
