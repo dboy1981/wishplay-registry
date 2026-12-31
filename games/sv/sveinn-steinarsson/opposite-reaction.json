@@ -1,0 +1,60 @@
+{
+  "schema": 1,
+  "id": "sveinn-steinarsson/opposite-reaction",
+  "status": "indexed",
+  "repo": {
+    "url": "https://github.com/sveinn-steinarsson/opposite-reaction",
+    "repositoryId": 155917531,
+    "license": "MIT",
+    "forkOf": null
+  },
+  "release": {
+    "tag": null,
+    "commit": "b6b943554c8fb83c71ab1fb65f416b54c7483746",
+    "immutable": false,
+    "asset": null,
+    "bytes": null,
+    "sha256": null,
+    "entry": "index.html"
+  },
+  "web": {
+    "url": "https://sveinn-steinarsson.github.io/opposite-reaction/",
+    "entrySha256": "9b190b8e491c87055653b0ebc41f5d5bd0f6d50543bbf50152ed3f1c9146f593",
+    "sameAsRelease": true
+  },
+  "measured": {
+    "checkedAt": "2026-12-31",
+    "engine": null,
+    "render": "dom",
+    "input": [
+      "mouse",
+      "touch"
+    ],
+    "audio": false,
+    "saves": true,
+    "unpackedBytes": 593130,
+    "firstFrameMs": 40,
+    "externalRequests": [],
+    "errors": 0
+  },
+  "authored": {
+    "title": {
+      "zh": "反向联动",
+      "en": "Opposite Reaction"
+    },
+    "summary": {
+      "zh": "推动成组的方块，把两个蓝点连起来就过关。麻烦在于同色的方块会朝相反方向一起动。用鼠标或手指拖动，适合慢慢想。",
+      "en": "Slide groups of blocks to connect the two blue dots. The catch: blocks of the same colour move in the opposite direction. Drag with a mouse or finger."
+    },
+    "tags": [
+      "解谜",
+      "益智",
+      "极简"
+    ],
+    "devices": [
+      "phone",
+      "computer"
+    ],
+    "confirmedByAuthor": false
+  }
+}
