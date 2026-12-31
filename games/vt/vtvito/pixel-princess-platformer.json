@@ -1,0 +1,57 @@
+{
+  "schema": 1,
+  "id": "VTvito/pixel-princess-platformer",
+  "status": "indexed",
+  "repo": {
+    "url": "https://github.com/VTvito/pixel-princess-platformer",
+    "repositoryId": 1280168683,
+    "license": "MIT",
+    "forkOf": null
+  },
+  "release": {
+    "tag": null,
+    "commit": "ba20bc410b446c970df3c8fc10ad9fc31a425e28",
+    "immutable": false,
+    "asset": null,
+    "bytes": null,
+    "sha256": null,
+    "entry": "index.html"
+  },
+  "measured": {
+    "checkedAt": "2026-12-31",
+    "engine": null,
+    "render": "webgl",
+    "input": [
+      "keyboard",
+      "mouse",
+      "touch",
+      "gamepad"
+    ],
+    "audio": true,
+    "saves": true,
+    "unpackedBytes": 10015628,
+    "firstFrameMs": 273,
+    "externalRequests": [],
+    "errors": 0
+  },
+  "authored": {
+    "title": {
+      "zh": "像素公主",
+      "en": "Pixel Princess"
+    },
+    "summary": {
+      "zh": "像素风平台跳跃，选一位公主穿过六个世界，收集苹果，跳过敌人和荆棘。左右方向键移动，空格跳；手机横着拿，屏幕上有按键。",
+      "en": "A pixel platformer with six worlds. Pick a princess, collect apples and jump over enemies and thorns. Arrows and Space, or on-screen buttons with the phone sideways."
+    },
+    "tags": [
+      "平台",
+      "跳跃",
+      "像素"
+    ],
+    "devices": [
+      "phone",
+      "computer"
+    ],
+    "confirmedByAuthor": false
+  }
+}
