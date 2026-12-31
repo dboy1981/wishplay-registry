@@ -1,0 +1,60 @@
+{
+  "schema": 1,
+  "id": "Leonxlnx/komorebi",
+  "status": "indexed",
+  "repo": {
+    "url": "https://github.com/Leonxlnx/komorebi",
+    "repositoryId": 1508916052,
+    "license": "MIT",
+    "forkOf": null
+  },
+  "release": {
+    "tag": "v1.1.0",
+    "commit": "a73d746ba6a7c4ba30b497b5a4c9f86ef5fad78f",
+    "immutable": false,
+    "asset": "KOMOREBI.html",
+    "bytes": 7733949,
+    "sha256": "3e7d9c4e055e2416b8869d8d13a7713fcabd3b9c2776e115c8a93cbace0bbacb",
+    "entry": "index.html"
+  },
+  "measured": {
+    "checkedAt": "2026-12-31",
+    "engine": {
+      "name": "three",
+      "version": "r188"
+    },
+    "render": "webgl",
+    "input": [
+      "keyboard",
+      "mouse",
+      "touch",
+      "gamepad"
+    ],
+    "audio": true,
+    "saves": true,
+    "unpackedBytes": 7733949,
+    "firstFrameMs": 910,
+    "externalRequests": [],
+    "errors": 0
+  },
+  "authored": {
+    "title": {
+      "zh": "木漏日",
+      "en": "Komorebi"
+    },
+    "summary": {
+      "zh": "在日本山林里开车兜风的 3D 驾驶游戏，能自由开、计时、漂移、找灯笼，还能换天气和时段。WASD 驾驶，空格手刹；手机请横着拿。加载要等几秒。",
+      "en": "A 3D drive through a Japanese forest with free roam, time trial, drift and lantern hunt, plus changeable weather. WASD to drive, Space for handbrake. Hold a phone sideways."
+    },
+    "tags": [
+      "驾驶",
+      "3D",
+      "放松"
+    ],
+    "devices": [
+      "phone",
+      "computer"
+    ],
+    "confirmedByAuthor": false
+  }
+}
