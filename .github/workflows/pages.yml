@@ -16,8 +16,10 @@ on:
 permissions:
   contents: read
 
+# Only one run waits in line, and a newer one replaces it. That is fine for real runs, since each reads the latest main,
+# but a run that is about to be skipped must not take the place of one that publishes, so it gets a line of its own.
 concurrency:
-  group: pages
+  group: ${{ github.event_name == 'workflow_run' && github.event.workflow_run.conclusion != 'success' && format('pages-skipped-{0}', github.run_id) || 'pages' }}
 
 jobs:
   # This one downloads and runs games, so it can only read, and only hands over pictures.
