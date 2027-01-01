@@ -1,0 +1,59 @@
+{
+  "schema": 1,
+  "id": "Bozar/cursedSouls",
+  "status": "indexed",
+  "repo": {
+    "url": "https://github.com/Bozar/cursedSouls",
+    "repositoryId": 135027201,
+    "license": "MIT",
+    "forkOf": null
+  },
+  "release": {
+    "tag": null,
+    "branch": "gh-pages",
+    "commit": "112cf4c09605f65ab7a1e821d1bc79d14e5ed99d",
+    "immutable": false,
+    "asset": null,
+    "bytes": null,
+    "sha256": null,
+    "entry": "index.html"
+  },
+  "web": {
+    "url": "https://bozar.github.io/cursedSouls/",
+    "entrySha256": "728d8384ed9bc5e2aeac8587afc0516f6b160ed5edda44464863d368bd7968a3",
+    "sameAsRelease": true
+  },
+  "measured": {
+    "checkedAt": "2027-01-01",
+    "engine": null,
+    "render": "canvas",
+    "input": [
+      "keyboard"
+    ],
+    "audio": false,
+    "saves": true,
+    "unpackedBytes": 469781,
+    "firstFrameMs": 284,
+    "externalRequests": [],
+    "errors": 0
+  },
+  "authored": {
+    "title": {
+      "zh": "诅咒之魂",
+      "en": "Cursed Souls"
+    },
+    "summary": {
+      "zh": "纯文字画面的回合制地牢冒险。捡起能量球存着，再挑时机放出去打敌人，然后下楼。方向键或 hjkl 移动，空格捡球、瞄准和下楼，问号看帮助。文字是英文。",
+      "en": "A turn-based text roguelike. Pick up power orbs, save them, and choose when to use them on enemies. Arrows or hjkl to move, Space to pick up, aim and go downstairs, ? for help."
+    },
+    "tags": [
+      "地牢",
+      "回合制",
+      "文字"
+    ],
+    "devices": [
+      "computer"
+    ],
+    "confirmedByAuthor": false
+  }
+}
