@@ -1,0 +1,61 @@
+{
+  "schema": 1,
+  "id": "Haseeb35/Shadow-Game",
+  "status": "indexed",
+  "repo": {
+    "url": "https://github.com/Haseeb35/Shadow-Game",
+    "repositoryId": 1364654125,
+    "license": "MIT",
+    "forkOf": null
+  },
+  "release": {
+    "tag": null,
+    "commit": "d68d16c4d4ec64c3a5810185721a68f3c1fe8c8e",
+    "immutable": false,
+    "asset": null,
+    "bytes": null,
+    "sha256": null,
+    "entry": "index.html"
+  },
+  "web": {
+    "url": "https://haseeb35.github.io/Shadow-Game/",
+    "entrySha256": "28990478844b5a449428f0ed0cf40a6a5b3dbec4246b9e98ac88c15494936a55",
+    "sameAsRelease": true
+  },
+  "measured": {
+    "checkedAt": "2027-01-01",
+    "engine": null,
+    "render": "canvas",
+    "input": [
+      "keyboard",
+      "mouse",
+      "touch"
+    ],
+    "audio": true,
+    "saves": true,
+    "unpackedBytes": 216755,
+    "firstFrameMs": 384,
+    "externalRequests": [],
+    "errors": 0
+  },
+  "authored": {
+    "title": {
+      "zh": "影子自我",
+      "en": "Shadow Self"
+    },
+    "summary": {
+      "zh": "解谜平台跳跃，你的影子会在两秒后重复你做过的动作，要和它配合踩机关、开门，一共 12 关。方向键或 A/D 移动，空格跳，手机有触屏按键。",
+      "en": "A puzzle platformer where your shadow repeats your moves two seconds later. Work with it to press switches and open doors over 12 levels. Arrows or A/D, Space to jump, touch buttons on phones."
+    },
+    "tags": [
+      "平台",
+      "解谜",
+      "跳跃"
+    ],
+    "devices": [
+      "phone",
+      "computer"
+    ],
+    "confirmedByAuthor": false
+  }
+}
