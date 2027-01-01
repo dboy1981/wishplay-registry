@@ -1,0 +1,61 @@
+{
+  "schema": 1,
+  "id": "KilledByAPixel/GoYomi",
+  "status": "indexed",
+  "repo": {
+    "url": "https://github.com/KilledByAPixel/GoYomi",
+    "repositoryId": 1386461329,
+    "license": "GPL-3.0",
+    "forkOf": null
+  },
+  "release": {
+    "tag": null,
+    "commit": "8f1e4c5231b253d17e57311515c91b5d093fd2a0",
+    "immutable": false,
+    "asset": null,
+    "bytes": null,
+    "sha256": null,
+    "entry": "index.html"
+  },
+  "web": {
+    "url": "https://killedbyapixel.github.io/GoYomi/",
+    "entrySha256": "439fdba04d3cf19f001b7201bfd01891a16e20f376fc783f0cb5df95e072793e",
+    "sameAsRelease": false
+  },
+  "measured": {
+    "checkedAt": "2027-01-01",
+    "engine": null,
+    "render": "dom",
+    "input": [
+      "keyboard",
+      "mouse",
+      "touch"
+    ],
+    "audio": false,
+    "saves": true,
+    "unpackedBytes": 10281925,
+    "firstFrameMs": 68,
+    "externalRequests": [],
+    "errors": 0
+  },
+  "authored": {
+    "title": {
+      "zh": "围棋小教练",
+      "en": "GoYomi"
+    },
+    "summary": {
+      "zh": "在浏览器里和 KataGo 下 9 路围棋，教练会给你每一步打分，也能要提示，适合学棋。点棋盘落子，电脑和手机都能玩，首次加载要等一会儿。界面是英文。",
+      "en": "Play 9x9 Go against KataGo in your browser. A coach grades each move and can give hints, good for learning. Click or tap to place a stone. The first load takes a moment."
+    },
+    "tags": [
+      "围棋",
+      "棋类",
+      "学习"
+    ],
+    "devices": [
+      "phone",
+      "computer"
+    ],
+    "confirmedByAuthor": false
+  }
+}
