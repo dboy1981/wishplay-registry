@@ -1,0 +1,65 @@
+{
+  "schema": 1,
+  "id": "StarKnightt/mountain-king",
+  "status": "indexed",
+  "repo": {
+    "url": "https://github.com/StarKnightt/mountain-king",
+    "repositoryId": 1508509631,
+    "license": "MIT",
+    "forkOf": null
+  },
+  "release": {
+    "tag": null,
+    "commit": "8bef946459b6fe12d66ffe3a4da1f9003944d598",
+    "immutable": false,
+    "asset": null,
+    "bytes": null,
+    "sha256": null,
+    "entry": "index.html"
+  },
+  "web": {
+    "url": "https://starknightt.github.io/mountain-king/",
+    "entrySha256": "e4b34f5a549db026c11c76a1c49d601019d172331c0b65acc9ce90100740ddac",
+    "sameAsRelease": true
+  },
+  "measured": {
+    "checkedAt": "2027-01-01",
+    "engine": {
+      "name": "three",
+      "version": "r187"
+    },
+    "render": "dom",
+    "input": [
+      "keyboard",
+      "mouse",
+      "touch"
+    ],
+    "audio": false,
+    "saves": true,
+    "unpackedBytes": 10443283,
+    "firstFrameMs": 104,
+    "externalRequests": [],
+    "errors": 0
+  },
+  "authored": {
+    "title": {
+      "zh": "山之王",
+      "en": "Mountain King"
+    },
+    "summary": {
+      "zh": "唤醒山丘化成的巨人，扮演红披风骑士，在巨剑落下时格挡反击。WASD 移动，鼠标左键挥剑、右键格挡，E 重击，空格翻滚。初次可选 Calm。需要支持 WebGPU 的电脑浏览器，加载山谷需要一些时间。",
+      "en": "Wake a giant and parry its sword as it falls. Move with WASD, left-click to slash, right-click to block, E to strike hard and Space to roll. Try Calm first. Requires a desktop browser with WebGPU."
+    },
+    "tags": [
+      "动作",
+      "剑术",
+      "首领战",
+      "3D",
+      "WebGPU"
+    ],
+    "devices": [
+      "computer"
+    ],
+    "confirmedByAuthor": false
+  }
+}
