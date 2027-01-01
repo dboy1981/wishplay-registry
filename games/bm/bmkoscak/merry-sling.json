@@ -1,0 +1,56 @@
+{
+  "schema": 1,
+  "id": "BMKoscak/merry-sling",
+  "status": "indexed",
+  "repo": {
+    "url": "https://github.com/BMKoscak/merry-sling",
+    "repositoryId": 1485484022,
+    "license": "MIT",
+    "forkOf": null
+  },
+  "release": {
+    "tag": "v1.6.0",
+    "commit": "65d41e44f11bcbf4cd83ff4c0a7506c02058a1a4",
+    "immutable": false,
+    "asset": null,
+    "bytes": null,
+    "sha256": null,
+    "entry": "index.html"
+  },
+  "measured": {
+    "checkedAt": "2027-01-01",
+    "engine": null,
+    "render": "canvas",
+    "input": [
+      "keyboard",
+      "mouse",
+      "touch",
+      "gamepad"
+    ],
+    "audio": true,
+    "saves": true,
+    "unpackedBytes": 81628512,
+    "firstFrameMs": 676,
+    "externalRequests": [],
+    "errors": 0
+  },
+  "authored": {
+    "title": {
+      "zh": "圣诞弹弓",
+      "en": "Merry Sling"
+    },
+    "summary": {
+      "zh": "圣诞弹弓闯关：往后拉弹弓把圣诞老人射出去，砸冰架、打小怪、撞礼物，四个场景共 24 关。目前只在电脑上确认能玩。会联网：单人过关后填了名字，名字和分数就会上传到公开排行榜，以后过关自动上传；不填不上传。",
+      "en": "Christmas slingshot: launch Santa and smash ice in 24 levels. Tested on computers. Goes online: enter a name after a solo win and your name and scores are posted to a public leaderboard from then on."
+    },
+    "tags": [
+      "弹弓",
+      "物理",
+      "圣诞"
+    ],
+    "devices": [
+      "computer"
+    ],
+    "confirmedByAuthor": false
+  }
+}
