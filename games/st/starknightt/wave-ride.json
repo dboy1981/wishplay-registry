@@ -28,7 +28,7 @@
       "name": "three",
       "version": "r187"
     },
-    "render": "webgpu",
+    "render": "canvas",
     "input": [
       "keyboard",
       "mouse",
