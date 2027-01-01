@@ -1,0 +1,61 @@
+{
+  "schema": 1,
+  "id": "DUBSOpenHub/skysprout",
+  "status": "indexed",
+  "repo": {
+    "url": "https://github.com/DUBSOpenHub/skysprout",
+    "repositoryId": 1363037111,
+    "license": "MIT",
+    "forkOf": null
+  },
+  "release": {
+    "tag": null,
+    "commit": "8c0484fc4243cc98507173d4b49a5658ff8b960f",
+    "immutable": false,
+    "asset": null,
+    "bytes": null,
+    "sha256": null,
+    "entry": "index.html"
+  },
+  "web": {
+    "url": "https://dubsopenhub.github.io/skysprout/",
+    "entrySha256": "cbcb72e76002b7fdb7c047c3546cee2e26903ea209b504740e58e6af34929d78",
+    "sameAsRelease": true
+  },
+  "measured": {
+    "checkedAt": "2027-01-01",
+    "engine": null,
+    "render": "canvas",
+    "input": [
+      "keyboard",
+      "mouse",
+      "touch"
+    ],
+    "audio": true,
+    "saves": true,
+    "unpackedBytes": 427930,
+    "firstFrameMs": 334,
+    "externalRequests": [],
+    "errors": 0
+  },
+  "authored": {
+    "title": {
+      "zh": "天空小芽",
+      "en": "Sky Sprout"
+    },
+    "summary": {
+      "zh": "明亮的像素平台跳跃，有三个世界可以闯。方向键移动，空格跳，Shift 跑，手机屏幕上有按键。电脑屏幕较矮时，页面要稍微往下滚一点。",
+      "en": "A bright pixel platformer with three worlds. Arrows to move, Space to jump, Shift to run, on-screen buttons on phones. On short computer screens, scroll down slightly."
+    },
+    "tags": [
+      "平台",
+      "跳跃",
+      "像素"
+    ],
+    "devices": [
+      "phone",
+      "computer"
+    ],
+    "confirmedByAuthor": false
+  }
+}
