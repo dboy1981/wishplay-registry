@@ -1,0 +1,61 @@
+{
+  "schema": 1,
+  "id": "Wjd0011/skyline-runner",
+  "status": "indexed",
+  "repo": {
+    "url": "https://github.com/Wjd0011/skyline-runner",
+    "repositoryId": 1425343995,
+    "license": "MIT",
+    "forkOf": null
+  },
+  "release": {
+    "tag": "v2.0.0",
+    "commit": "652e6780662b249aa6d38ec72a80b983872644da",
+    "immutable": false,
+    "asset": null,
+    "bytes": null,
+    "sha256": null,
+    "entry": "index.html"
+  },
+  "web": {
+    "url": "https://wjd0011.github.io/skyline-runner/",
+    "entrySha256": "1bb024ecdffecc70e9aac914d20087a999b6a32ae25ec6805a6bac950320d332",
+    "sameAsRelease": true
+  },
+  "measured": {
+    "checkedAt": "2027-01-01",
+    "engine": null,
+    "render": "canvas",
+    "input": [
+      "keyboard",
+      "mouse",
+      "touch"
+    ],
+    "audio": false,
+    "saves": true,
+    "unpackedBytes": 928023,
+    "firstFrameMs": 382,
+    "externalRequests": [],
+    "errors": 0
+  },
+  "authored": {
+    "title": {
+      "zh": "天际行者",
+      "en": "Skyline Runner"
+    },
+    "summary": {
+      "zh": "霓虹风平台跳跃，在高空平台之间奔跑，地形每次都不一样。A/D 移动，空格跳，手机有触屏按键。可以切换中文和英文。",
+      "en": "A neon platformer set high above the city, with a different layout every run. A/D to move, Space to jump, touch buttons on phones. In Chinese and English."
+    },
+    "tags": [
+      "平台",
+      "跳跃",
+      "霓虹"
+    ],
+    "devices": [
+      "phone",
+      "computer"
+    ],
+    "confirmedByAuthor": false
+  }
+}
