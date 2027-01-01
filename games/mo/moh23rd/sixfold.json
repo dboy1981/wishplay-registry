@@ -1,0 +1,61 @@
+{
+  "schema": 1,
+  "id": "Moh23rd/Sixfold",
+  "status": "indexed",
+  "repo": {
+    "url": "https://github.com/Moh23rd/Sixfold",
+    "repositoryId": 1449625905,
+    "license": "GPL-3.0",
+    "forkOf": null
+  },
+  "release": {
+    "tag": "v7.0.7",
+    "commit": "ae95800716d75d3dfad6692a695440bc674c0d6f",
+    "immutable": false,
+    "asset": null,
+    "bytes": null,
+    "sha256": null,
+    "entry": "index.html"
+  },
+  "web": {
+    "url": "https://moh23rd.github.io/Sixfold/",
+    "entrySha256": "9b2f5fd3676215cb93f4bb68785aab4cda336ca88f5156dc936d4455fc446cf7",
+    "sameAsRelease": true
+  },
+  "measured": {
+    "checkedAt": "2027-01-01",
+    "engine": null,
+    "render": "dom",
+    "input": [
+      "keyboard",
+      "mouse",
+      "touch"
+    ],
+    "audio": false,
+    "saves": true,
+    "unpackedBytes": 7517905,
+    "firstFrameMs": 132,
+    "externalRequests": [],
+    "errors": 0
+  },
+  "authored": {
+    "title": {
+      "zh": "六合一小游戏",
+      "en": "Sixfold"
+    },
+    "summary": {
+      "zh": "一个页面里有六款小游戏：数字合并、数独、井字棋、扫雷、水排序和水果合成。有中文界面，电脑用键盘或鼠标，手机直接点和划。",
+      "en": "Six small games in one page: number merge, sudoku, tic-tac-toe, minesweeper, water sort and fruit merge. Play with keyboard, mouse or touch."
+    },
+    "tags": [
+      "合集",
+      "益智",
+      "休闲"
+    ],
+    "devices": [
+      "phone",
+      "computer"
+    ],
+    "confirmedByAuthor": false
+  }
+}
