@@ -1,0 +1,54 @@
+{
+  "schema": 1,
+  "id": "rhmoller/js13k-2015",
+  "status": "indexed",
+  "repo": {
+    "url": "https://github.com/rhmoller/js13k-2015",
+    "repositoryId": 42336888,
+    "license": "MIT",
+    "forkOf": null
+  },
+  "release": {
+    "tag": "1.0.0",
+    "commit": "bffade8979728c47fe0dc1fabb6ace04474de280",
+    "immutable": false,
+    "asset": "rhmoller-js13k.zip",
+    "bytes": 12050,
+    "sha256": "b5ee74334c51a2cf2a3bbbc1c5bbd4ca4ef808fce0d7bb675ab84226a1355be0",
+    "entry": "index.html"
+  },
+  "measured": {
+    "checkedAt": "2027-01-01",
+    "engine": null,
+    "render": "canvas",
+    "input": [
+      "keyboard",
+      "touch"
+    ],
+    "audio": false,
+    "saves": false,
+    "unpackedBytes": 52080,
+    "firstFrameMs": 293,
+    "externalRequests": [],
+    "errors": 0
+  },
+  "authored": {
+    "title": {
+      "zh": "银河逆火",
+      "en": "Galactic Backfire"
+    },
+    "summary": {
+      "zh": "小巧的太空射击，敌机会从各个方向冒出来，包括你的身后。方向键或 WASD 移动，空格或回车开火，三条命，打完一区进下一区。",
+      "en": "A tiny space shooter where enemies come from every side, including behind you. Arrows or WASD to move, Space or Enter to shoot. Three lives, sector after sector."
+    },
+    "tags": [
+      "射击",
+      "太空",
+      "街机"
+    ],
+    "devices": [
+      "computer"
+    ],
+    "confirmedByAuthor": false
+  }
+}
