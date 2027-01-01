@@ -1,0 +1,54 @@
+{
+  "schema": 1,
+  "id": "knadh/wordpluck",
+  "status": "indexed",
+  "repo": {
+    "url": "https://github.com/knadh/wordpluck",
+    "repositoryId": 230584362,
+    "license": "MIT",
+    "forkOf": null
+  },
+  "release": {
+    "tag": null,
+    "commit": "3fc5e18ccd2aeb982cfb5d91eef2ac7f8f4a7aca",
+    "immutable": false,
+    "asset": null,
+    "bytes": null,
+    "sha256": null,
+    "entry": "index.html"
+  },
+  "measured": {
+    "checkedAt": "2027-01-01",
+    "engine": null,
+    "render": "canvas",
+    "input": [
+      "mouse",
+      "touch"
+    ],
+    "audio": true,
+    "saves": false,
+    "unpackedBytes": 150753,
+    "firstFrameMs": 257,
+    "externalRequests": [],
+    "errors": 0
+  },
+  "authored": {
+    "title": {
+      "zh": "摘单词",
+      "en": "Word Pluck"
+    },
+    "summary": {
+      "zh": "英文打字练习小游戏，单词像下雨一样落下来，赶在落地前打对。空格暂停，可以打开提示提前看到后面的单词。需要实体键盘。",
+      "en": "A typing game where English words fall like rain. Type each one before it lands. Space pauses, and optional tips show upcoming words. Needs a physical keyboard."
+    },
+    "tags": [
+      "打字",
+      "英语",
+      "休闲"
+    ],
+    "devices": [
+      "computer"
+    ],
+    "confirmedByAuthor": false
+  }
+}
