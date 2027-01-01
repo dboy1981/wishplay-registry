@@ -1,0 +1,61 @@
+{
+  "schema": 1,
+  "id": "549763551/spider-solitaire",
+  "status": "indexed",
+  "repo": {
+    "url": "https://github.com/549763551/spider-solitaire",
+    "repositoryId": 1425393460,
+    "license": "MIT",
+    "forkOf": null
+  },
+  "release": {
+    "tag": "v1.0.0",
+    "commit": "44fb6ed483b04c0fdd0a7c378f86cb4734c84cb3",
+    "immutable": false,
+    "asset": "spider-solitaire-v1.0.0.zip",
+    "bytes": 27213,
+    "sha256": "61626b9435046dd1fd2316b0ebd5b5bbd4caf90e012eb25b5c27cf8cfa06c424",
+    "entry": "index.html"
+  },
+  "web": {
+    "url": "https://549763551.github.io/spider-solitaire/",
+    "entrySha256": "d63cd9314f7111269d67617841f1da152d69c1ed047f28dfb17c358a346ad53b",
+    "sameAsRelease": true
+  },
+  "measured": {
+    "checkedAt": "2027-01-01",
+    "engine": null,
+    "render": "dom",
+    "input": [
+      "keyboard",
+      "mouse",
+      "touch"
+    ],
+    "audio": true,
+    "saves": true,
+    "unpackedBytes": 80201,
+    "firstFrameMs": 88,
+    "externalRequests": [],
+    "errors": 0
+  },
+  "authored": {
+    "title": {
+      "zh": "蜘蛛纸牌",
+      "en": "Spider Solitaire"
+    },
+    "summary": {
+      "zh": "中文蜘蛛纸牌，可选单色、双色和四色，有提示和自动走牌。拖动或点牌，把同花色从 K 到 A 排好就能收走。电脑和手机都能玩。",
+      "en": "Spider Solitaire in Chinese with one, two or four suits, hints and auto-move. Build runs from King to Ace in one suit to clear them. Works with mouse and touch."
+    },
+    "tags": [
+      "纸牌",
+      "接龙",
+      "休闲"
+    ],
+    "devices": [
+      "phone",
+      "computer"
+    ],
+    "confirmedByAuthor": false
+  }
+}
