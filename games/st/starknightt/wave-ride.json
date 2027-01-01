@@ -1,0 +1,64 @@
+{
+  "schema": 1,
+  "id": "StarKnightt/wave-ride",
+  "status": "indexed",
+  "repo": {
+    "url": "https://github.com/StarKnightt/wave-ride",
+    "repositoryId": 1506802824,
+    "license": "MIT",
+    "forkOf": null
+  },
+  "release": {
+    "tag": null,
+    "commit": "ae9cd07f49204f2c27ee601319655a0ea8643abf",
+    "immutable": false,
+    "asset": null,
+    "bytes": null,
+    "sha256": null,
+    "entry": "index.html"
+  },
+  "web": {
+    "url": "https://starknightt.github.io/wave-ride/",
+    "entrySha256": "de252ae1c8fb5941966aac6d837033e960539bb5ff1d910476758567ca0a55a6",
+    "sameAsRelease": true
+  },
+  "measured": {
+    "checkedAt": "2027-01-01",
+    "engine": {
+      "name": "three",
+      "version": "r187"
+    },
+    "render": "canvas",
+    "input": [
+      "keyboard",
+      "mouse",
+      "touch"
+    ],
+    "audio": false,
+    "saves": true,
+    "unpackedBytes": 14915347,
+    "firstFrameMs": 574,
+    "externalRequests": [],
+    "errors": 0
+  },
+  "authored": {
+    "title": {
+      "zh": "浪管",
+      "en": "Wave Ride"
+    },
+    "summary": {
+      "zh": "选 Ride the wave，钻进卷起的巨浪，尽量在浪管里多待几秒。A、D 控制高低，W 加速，空格下蹲，C 切换到空中视角。需要支持 WebGPU 的电脑浏览器和键盘。",
+      "en": "Choose Ride the wave and stay inside the barrel as long as you can. Carve with A/D, pump with W, crouch with Space and switch cameras with C. Requires a desktop browser with WebGPU and a keyboard."
+    },
+    "tags": [
+      "运动",
+      "冲浪",
+      "3D",
+      "WebGPU"
+    ],
+    "devices": [
+      "computer"
+    ],
+    "confirmedByAuthor": false
+  }
+}
