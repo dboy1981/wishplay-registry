@@ -1,0 +1,55 @@
+{
+  "schema": 1,
+  "id": "pwmarcz/kaboom",
+  "status": "indexed",
+  "repo": {
+    "url": "https://github.com/pwmarcz/kaboom",
+    "repositoryId": 222571461,
+    "license": "MIT",
+    "forkOf": null
+  },
+  "release": {
+    "tag": null,
+    "commit": "2c5cc170ae7a2ac6faf4da348e13b50c5c3dddb4",
+    "immutable": false,
+    "asset": null,
+    "bytes": null,
+    "sha256": null,
+    "entry": "index.html"
+  },
+  "measured": {
+    "checkedAt": "2027-01-01",
+    "engine": null,
+    "render": "dom",
+    "input": [
+      "mouse",
+      "touch"
+    ],
+    "audio": false,
+    "saves": false,
+    "unpackedBytes": 409885,
+    "firstFrameMs": 40,
+    "externalRequests": [],
+    "errors": 0
+  },
+  "authored": {
+    "title": {
+      "zh": "残酷扫雷",
+      "en": "Kaboom"
+    },
+    "summary": {
+      "zh": "残酷但公平的扫雷：能推理出安全格时，乱猜必定踩雷；实在推不出来时，猜哪格都安全。点击翻开格子，电脑和手机都能玩。界面是英文。",
+      "en": "Minesweeper that is cruel but fair. Guess when a safe move exists and you will hit a mine; guess when there is none and you are safe. Works with mouse and touch."
+    },
+    "tags": [
+      "扫雷",
+      "益智",
+      "推理"
+    ],
+    "devices": [
+      "phone",
+      "computer"
+    ],
+    "confirmedByAuthor": false
+  }
+}
