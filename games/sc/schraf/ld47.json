@@ -1,0 +1,61 @@
+{
+  "schema": 1,
+  "id": "schraf/LD47",
+  "status": "indexed",
+  "repo": {
+    "url": "https://github.com/schraf/LD47",
+    "repositoryId": 300745544,
+    "license": "MIT",
+    "forkOf": null
+  },
+  "release": {
+    "tag": "v1.0",
+    "commit": "995a315ab0ab7987aac62e65e006066550bb6327",
+    "immutable": false,
+    "asset": "LoopRunners_web.zip",
+    "bytes": 5587451,
+    "sha256": "12820b7d1eaf3a0a751afbc9c07ae39293427a2b1881ae0b7b012e7d48fd79fc",
+    "entry": "index.html"
+  },
+  "web": {
+    "url": "https://schraf.github.io/LD47/",
+    "entrySha256": "92529ea0c965888883e489f1b5b5334d465f91d39272ad7255da415452946219",
+    "sameAsRelease": false
+  },
+  "measured": {
+    "checkedAt": "2027-01-01",
+    "engine": null,
+    "render": "webgl",
+    "input": [
+      "keyboard",
+      "mouse",
+      "touch",
+      "gamepad"
+    ],
+    "audio": true,
+    "saves": false,
+    "unpackedBytes": 9815514,
+    "firstFrameMs": 336,
+    "externalRequests": [],
+    "errors": 0
+  },
+  "authored": {
+    "title": {
+      "zh": "绕圈选手",
+      "en": "Loop Runners"
+    },
+    "summary": {
+      "zh": "像素风轮滑竞速对抗，在环形赛道上一圈圈超过对手。点一下开始，空格跳过说明，方向键移动，Z 推人，X 冲刺。",
+      "en": "A pixel-art roller derby on an oval track. Click to start and press Space to skip the instructions. Arrows to move, Z to push, X to sprint."
+    },
+    "tags": [
+      "竞速",
+      "体育",
+      "像素"
+    ],
+    "devices": [
+      "computer"
+    ],
+    "confirmedByAuthor": false
+  }
+}
