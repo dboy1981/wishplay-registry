@@ -1,0 +1,61 @@
+{
+  "schema": 1,
+  "id": "dcjaychou-design/Ridge-Run",
+  "status": "indexed",
+  "repo": {
+    "url": "https://github.com/dcjaychou-design/Ridge-Run",
+    "repositoryId": 1444354056,
+    "license": "MIT",
+    "forkOf": null
+  },
+  "release": {
+    "tag": "v6.3.0",
+    "commit": "0a83a50ead48d1fdb21fdacada5bb8f5f1b810a6",
+    "immutable": false,
+    "asset": "Ridge-Run.html",
+    "bytes": 604944,
+    "sha256": "7caf1bad2b376faeeddd6736b3084dc5ebcd6c1bd041353afb5cc1fec35c4d2d",
+    "entry": "index.html"
+  },
+  "web": {
+    "url": "https://dcjaychou-design.github.io/Ridge-Run/",
+    "entrySha256": "bd95edbb36c80c6183a595c70de8cc0ce174d7f1bef8a2686cb80a5caf373346",
+    "sameAsRelease": false
+  },
+  "measured": {
+    "checkedAt": "2027-01-01",
+    "engine": null,
+    "render": "canvas",
+    "input": [
+      "keyboard",
+      "mouse",
+      "touch"
+    ],
+    "audio": true,
+    "saves": true,
+    "unpackedBytes": 604944,
+    "firstFrameMs": 340,
+    "externalRequests": [],
+    "errors": 0
+  },
+  "authored": {
+    "title": {
+      "zh": "山脊冲刺",
+      "en": "Ridge Run"
+    },
+    "summary": {
+      "zh": "开车翻山越岭的中文驾驶游戏，控制油门和刹车，别翻车、别没油，看能跑多远。→ 或 D 加油，← 或 A 刹车，还有氮气；手机有触屏踏板，横着拿更好。",
+      "en": "A hill-climb driving game in Chinese. Balance throttle and brake, do not flip, and see how far you get. Right or D for gas, Left or A to brake, plus nitro. Touch pedals on phones."
+    },
+    "tags": [
+      "驾驶",
+      "物理",
+      "街机"
+    ],
+    "devices": [
+      "phone",
+      "computer"
+    ],
+    "confirmedByAuthor": false
+  }
+}
