@@ -1,0 +1,60 @@
+{
+  "schema": 1,
+  "id": "schibir/mineslitter",
+  "status": "indexed",
+  "repo": {
+    "url": "https://github.com/schibir/mineslitter",
+    "repositoryId": 110331099,
+    "license": "MIT",
+    "forkOf": null
+  },
+  "release": {
+    "tag": null,
+    "branch": "gh-pages",
+    "commit": "68d223ac7f5563914c9ac01df6aa765f8e675c0d",
+    "immutable": false,
+    "asset": null,
+    "bytes": null,
+    "sha256": null,
+    "entry": "index.html"
+  },
+  "web": {
+    "url": "https://schibir.github.io/mineslitter/",
+    "entrySha256": "d0dea060d16118359d848f01d593e834762b3f4cfe30f284c83ef84a723407f4",
+    "sameAsRelease": true
+  },
+  "measured": {
+    "checkedAt": "2027-01-01",
+    "engine": null,
+    "render": "canvas",
+    "input": [
+      "mouse",
+      "touch"
+    ],
+    "audio": false,
+    "saves": true,
+    "unpackedBytes": 383578,
+    "firstFrameMs": 270,
+    "externalRequests": [],
+    "errors": 0
+  },
+  "authored": {
+    "title": {
+      "zh": "反向扫雷",
+      "en": "Mineslitter"
+    },
+    "summary": {
+      "zh": "把扫雷反过来玩：数字已经给出，你要把地雷摆到对的位置，让每个数字都成立。手机上点格子放雷，点“Mark as empty”可改成标空格。界面是英文。",
+      "en": "Minesweeper in reverse. The numbers are given and you place the mines so that every number is right. Tap to place a mine, or switch to “Mark as empty” to rule cells out."
+    },
+    "tags": [
+      "扫雷",
+      "益智",
+      "推理"
+    ],
+    "devices": [
+      "phone"
+    ],
+    "confirmedByAuthor": false
+  }
+}
