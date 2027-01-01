@@ -1,0 +1,62 @@
+{
+  "schema": 1,
+  "id": "zommerfelds/ldjam53",
+  "status": "indexed",
+  "repo": {
+    "url": "https://github.com/zommerfelds/ldjam53",
+    "repositoryId": 634236612,
+    "license": "Apache-2.0",
+    "forkOf": null
+  },
+  "release": {
+    "tag": null,
+    "branch": "gh-pages",
+    "commit": "fc5dec19da8b4e6e1425263805d57e5e764d8d0c",
+    "immutable": false,
+    "asset": null,
+    "bytes": null,
+    "sha256": null,
+    "entry": "index.html"
+  },
+  "web": {
+    "url": "https://zommerfelds.github.io/ldjam53/",
+    "entrySha256": "13d0844b913d4dccb40573e4dcec2359890258db45ad5a720c4f0f34682f5871",
+    "sameAsRelease": true
+  },
+  "measured": {
+    "checkedAt": "2027-01-01",
+    "engine": null,
+    "render": "webgl",
+    "input": [
+      "keyboard",
+      "mouse",
+      "touch"
+    ],
+    "audio": true,
+    "saves": true,
+    "unpackedBytes": 7356310,
+    "firstFrameMs": 280,
+    "externalRequests": [],
+    "errors": 0
+  },
+  "authored": {
+    "title": {
+      "zh": "黑洞快递",
+      "en": "B.H.M.D.S."
+    },
+    "summary": {
+      "zh": "用黑洞送快递的物理解谜：拖动黑洞，用引力把一串包裹的路线掰弯，让它们准确飞到目标星球。一共 8 个星系，用鼠标或手指拖动。",
+      "en": "A physics puzzle about delivering parcels with black holes. Drag a black hole so its gravity bends the stream of packets to the planet. Eight galaxies. Drag with mouse or finger."
+    },
+    "tags": [
+      "解谜",
+      "物理",
+      "太空"
+    ],
+    "devices": [
+      "phone",
+      "computer"
+    ],
+    "confirmedByAuthor": false
+  }
+}
