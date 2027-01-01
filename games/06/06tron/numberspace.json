@@ -1,0 +1,54 @@
+{
+  "schema": 1,
+  "id": "06tron/numberspace",
+  "status": "indexed",
+  "repo": {
+    "url": "https://github.com/06tron/numberspace",
+    "repositoryId": 508460727,
+    "license": "GPL-3.0",
+    "forkOf": null
+  },
+  "release": {
+    "tag": null,
+    "commit": "f27a57344088c55affea5a9d1a50ae6cf038f5f3",
+    "immutable": false,
+    "asset": null,
+    "bytes": null,
+    "sha256": null,
+    "entry": "index.html"
+  },
+  "measured": {
+    "checkedAt": "2027-01-01",
+    "engine": null,
+    "render": "canvas",
+    "input": [
+      "keyboard",
+      "mouse"
+    ],
+    "audio": false,
+    "saves": false,
+    "unpackedBytes": 308647,
+    "firstFrameMs": 285,
+    "externalRequests": [],
+    "errors": 0
+  },
+  "authored": {
+    "title": {
+      "zh": "异形数独",
+      "en": "Numberspace"
+    },
+    "summary": {
+      "zh": "棋盘形状不寻常的数独，格子会拐弯、拼接，规则还是每行每区不重复。鼠标移到格子上，按数字键填写。界面是英文，目前只在电脑上确认能玩。",
+      "en": "Sudoku on unusual board shapes that bend and join in odd ways. Point at a cell with the mouse and press a number key to fill it. Checked on computers only."
+    },
+    "tags": [
+      "数独",
+      "益智",
+      "数字"
+    ],
+    "devices": [
+      "computer"
+    ],
+    "confirmedByAuthor": false
+  }
+}
