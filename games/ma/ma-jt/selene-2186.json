@@ -1,0 +1,64 @@
+{
+  "schema": 1,
+  "id": "Ma-Jt/selene-2186",
+  "status": "indexed",
+  "repo": {
+    "url": "https://github.com/Ma-Jt/selene-2186",
+    "repositoryId": 1516937191,
+    "license": "MIT",
+    "forkOf": null
+  },
+  "release": {
+    "tag": "v1.0.0",
+    "commit": "f81c8d527dcf2938c7972b02ebe4c61aec0a841b",
+    "immutable": false,
+    "asset": "Selene-2186.html",
+    "bytes": 9421077,
+    "sha256": "86a0b179c8367ebe396a63a4a280dd6baa2ecda91f27edd3be9790b6701a9fbb",
+    "entry": "index.html"
+  },
+  "web": {
+    "url": "https://ma-jt.github.io/selene-2186/",
+    "entrySha256": "86a0b179c8367ebe396a63a4a280dd6baa2ecda91f27edd3be9790b6701a9fbb",
+    "sameAsRelease": true
+  },
+  "measured": {
+    "checkedAt": "2027-01-01",
+    "engine": {
+      "name": "three",
+      "version": "r179"
+    },
+    "render": "webgl",
+    "input": [
+      "keyboard",
+      "mouse",
+      "touch"
+    ],
+    "audio": true,
+    "saves": false,
+    "unpackedBytes": 9421077,
+    "firstFrameMs": 842,
+    "externalRequests": [],
+    "errors": 0
+  },
+  "authored": {
+    "title": {
+      "zh": "月海漫游",
+      "en": "Selene 2186"
+    },
+    "summary": {
+      "zh": "开着月球车在 3D 月面上自由探索，低重力跳跃、扫描地形、放出无人机。WASD 驾驶，空格跳，Q 扫描，F 无人机；手机用屏幕摇杆和按键。",
+      "en": "Explore a 3D lunar surface in a rover with low-gravity jumps, terrain scans and a drone. WASD to drive, Space to jump, Q to scan, F for the drone. On-screen stick on phones."
+    },
+    "tags": [
+      "探索",
+      "3D",
+      "太空"
+    ],
+    "devices": [
+      "phone",
+      "computer"
+    ],
+    "confirmedByAuthor": false
+  }
+}
