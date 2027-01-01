@@ -1,0 +1,64 @@
+{
+  "schema": 1,
+  "id": "DandanITman/Nations-Reforged",
+  "status": "indexed",
+  "repo": {
+    "url": "https://github.com/DandanITman/Nations-Reforged",
+    "repositoryId": 1495619177,
+    "license": "MIT",
+    "forkOf": null
+  },
+  "release": {
+    "tag": "v0.3.1",
+    "commit": "b64843925ccb84c52a61451b8a31432c6eccad34",
+    "immutable": false,
+    "asset": "Nations-Reforged-HTML5-b9c9440.zip",
+    "bytes": 38100421,
+    "sha256": "b14ad9cc1c29609da20a574ee88e4b7be4dbe7513286a4f8060a17cbe804adab",
+    "entry": "index.html"
+  },
+  "web": {
+    "url": "https://dandanitman.github.io/Nations-Reforged/",
+    "entrySha256": "930192af013aac7e5581e4720ee6e500033d9ffabc1f8e6c589e20dc2d864f4e",
+    "sameAsRelease": false
+  },
+  "measured": {
+    "checkedAt": "2027-01-01",
+    "engine": {
+      "name": "three",
+      "version": "r186"
+    },
+    "render": "canvas",
+    "input": [
+      "keyboard",
+      "mouse",
+      "touch"
+    ],
+    "audio": true,
+    "saves": true,
+    "unpackedBytes": 43287176,
+    "firstFrameMs": 1290,
+    "externalRequests": [],
+    "errors": 0
+  },
+  "authored": {
+    "title": {
+      "zh": "列国重铸",
+      "en": "Nations Reforged"
+    },
+    "summary": {
+      "zh": "3D 即时战略，采集资源、造房子、训练部队，和电脑对手打遭遇战。点选单位和建筑后，用底部按钮下命令。界面是英文，手机也能操作，屏幕大些更舒服。",
+      "en": "A 3D real-time strategy game. Gather resources, build, train troops and fight skirmishes against AI. Select units or buildings and use the bar at the bottom. Works with mouse and touch."
+    },
+    "tags": [
+      "策略",
+      "即时战略",
+      "3D"
+    ],
+    "devices": [
+      "phone",
+      "computer"
+    ],
+    "confirmedByAuthor": false
+  }
+}
